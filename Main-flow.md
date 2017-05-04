@@ -28,5 +28,20 @@ Looking at the scheme above you will find exactly this inside of the pyramid_oer
 
 # Putting the parts together
 
-The only thing you have to do is to configure these sources inside of the yaml file so that they can access your maybe special organized data.
-To be able to do so you need to understand what is delivered with this app. We designed it to work out of the box in a standard configuration. Since the specification is really clear we provided a database representation of every part mentioned in the specification. We call this the standard database configuration. This standard configuration provides easy access to both above mentioned parts. You can imagine these like ready to use buckets where you can throw your data in (you need to fit your data in the model of course with FME, etc.). We provide this standard configuration for all 17 standard public law restrictions (see the pyramid_oereb.yml) and the above mentioned sources under part 1. This includes the sqlalchemy models, a source which can deal with the standard database scheme (defined by the specification) and a handy script to create this structures in your own database out of the box.
+The only thing you have to do is to configure these sources inside of the yaml file so that they (the sources) can access your maybe special organized data (how this can be done we will have a look at later).
+To be able to do so you need to understand what is delivered with this app. We designed it to work in a **standard configuration** out of the box. There are only a few steps to a up and running app.
+Since the specification is really clear we provided a database representation of every part mentioned in the specification.
+![standard_schema not found](https://github.com/camptocamp/pyramid_oereb/blob/master/doc/images/standard_schema.png)
+We call this the standard database configuration. This standard configuration provides easy access to both above mentioned parts. You can imagine these like ready to use buckets where you can throw your data in (you need to fit your data in the model of course with FME, etc.). We provide this standard configuration for all 17 standard public law restrictions (see the pyramid_oereb.yml) and the above mentioned sources under part 1. This includes the sqlalchemy models, a source which can deal with the standard database scheme (defined by the specification) and a handy script to create this structures in your own database out of the box.
+
+# In a nutshell (for a more detailed version see the README.md)
+
+1. get a running pyramid application
+2. install this package via pip
+3. get the pyramid_oereb.yml file out of this repository (choose version same as installed)
+4. add parameters to *.ini files
+5. create database (manual)
+6. run create_standard_tables command
+7. fill in your data
+8. start server
+9. have fun
