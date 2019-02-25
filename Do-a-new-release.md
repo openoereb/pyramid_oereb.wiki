@@ -26,7 +26,10 @@
 * Edit ```setup.py``` to increment version number (for new daily builds) and push right away, so that next daily builds have higher number
 
 ### GitHub release notes
-Set release notes in GitHub user interface
+Set release notes in GitHub user interface:
+* Click on Code, Releases, Draft a new release
+* Choose the tag version you created for the release (see above)
+* Choose a release title (see previous releases for examples) and click on "Publish release"
 
 ### Community communication
 If CI is clean and release is present on both platforms (pypi and dockerhub), communicate to the community -> this is handled via Clemens, send him an e-mail to inform him when everything OK
