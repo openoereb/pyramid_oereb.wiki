@@ -21,6 +21,7 @@
 * Check that this tag setting triggers a release by Travis CI,
   * On pypi 
   * On hub.docker.com/camptocamp/pyramid_oereb 
+  * Note that this may take quite some time! (the release pushes are done by Travis, at the end of the CI of the latest push)
 
 ### Increment version number in source
 * Edit ```setup.py``` to increment version number (for new daily builds) and push right away, so that next daily builds have higher number
