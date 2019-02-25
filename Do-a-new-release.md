@@ -3,13 +3,16 @@
 ### Quality check
 * Be sure to be working on master branch, and do ```git pull```
 * Check release number: Edit ```setup.py``` -> check version number is target number
-* If a new number is needed, choose a version number. To see which versions have previously been used, check on pypi, or use the following trick: pip install pyramid_oereb=999
+* If a new number is needed, choose a version number. To see which version was previously publishedbeen used, do ```pip search pyramid_oereb``` (or check on pypi.org). To see all versions that have been previously published, use the following trick: ```pip install pyramid_oereb==999```
 * Delete all local docker images and do a ```make clean-all```
-* Do a ```make serve``` locally and check that json + pdf generation are functional
-* Update migration notes, if applicable, and edit changelog (file ```CHANGES.rst```)
+* Do a ```make serve``` locally and check that json, xml and pdf generation are functional:
+** http://localhost:6543/oereb/extract/reduced/xml/CH113928077734
+** http://localhost:6543/oereb/extract/reduced/json/CH113928077734
+** http://localhost:6543/oereb/extract/reduced/pdf/CH113928077734
+* Update migration notes (file ```doc/source/changes.rst```), if applicable, and edit the changelog (file ```CHANGES.rst```)
 * Do a ```make doc```, and check quality of doc (in local browser)
 * Do a ```make checks```
-* Commit doc changes; push them right away!
+* Commit doc changes; you can push them right away, unless you are unsure about some points, in which case you can go through the normal pull request process.
 
 ### Set a version tag
 * Check that you are on master branch and up-to-date. 
