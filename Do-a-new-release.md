@@ -6,9 +6,9 @@
 * If a new number is needed, choose a version number. To see which version was previously publishedbeen used, do ```pip search pyramid_oereb``` (or check on pypi.org). To see all versions that have been previously published, use the following trick: ```pip install pyramid_oereb==999```
 * Delete all local docker images and do a ```make clean-all```
 * Do a ```make serve``` locally and check that json, xml and pdf generation are functional:
-** http://localhost:6543/oereb/extract/reduced/xml/CH113928077734
-** http://localhost:6543/oereb/extract/reduced/json/CH113928077734
-** http://localhost:6543/oereb/extract/reduced/pdf/CH113928077734
+  * http://localhost:6543/oereb/extract/reduced/xml/CH113928077734
+  * http://localhost:6543/oereb/extract/reduced/json/CH113928077734
+  * http://localhost:6543/oereb/extract/reduced/pdf/CH113928077734
 * Update migration notes (file ```doc/source/changes.rst```), if applicable, and edit the changelog (file ```CHANGES.rst```)
 * Do a ```make doc```, and check quality of doc (in local browser)
 * Do a ```make checks```
@@ -19,8 +19,8 @@
 * Choose a version number, beginning with “v” (for example ```v1.4.0```) to be consistent with previous releases
 * do ```git tag <version_number>; git push origin <version_number>```
 * Check that this tag setting triggers a release by Travis CI,
-** On pypi
-** On hub.docker.com/camptocamp/pyramid_oereb 
+  * On pypi 
+  * On hub.docker.com/camptocamp/pyramid_oereb 
 
 ### Increment version number in source
 * Edit ```setup.py``` to increment version number (for new daily builds) and push right away, so that next daily builds have higher number
