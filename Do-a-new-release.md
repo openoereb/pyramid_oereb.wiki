@@ -19,8 +19,8 @@
 * Choose a version number, beginning with “v” (for example ```v1.4.0```) to be consistent with previous releases
 * do ```git tag <version_number>; git push origin <version_number>```
 * Check that this tag setting triggers a release by Travis CI,
-  * On pypi 
-  * On hub.docker.com/camptocamp/pyramid_oereb 
+  * On [PyPI](https://pypi.org/project/pyramid-oereb/#history) 
+  * On [docker hub](https://hub.docker.com/r/camptocamp/pyramid-oereb/tags)
   * Note that this may take quite some time! (the release pushes are done by Travis, at the end of the CI of the latest push)
 
 ### Increment version number in source
