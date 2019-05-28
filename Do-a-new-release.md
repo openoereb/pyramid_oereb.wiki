@@ -32,6 +32,9 @@ Set release notes in GitHub user interface:
 * Choose the tag version you created for the release (see above)
 * Choose a release title (see previous releases for examples) and click on "Publish release"
 
+### Mapfish Print templates release
+If changes affected the Mapfish Print proxy or the templates, create a new tag and release with the same name at [openoereb/pyramid_oereb_mfp](https://github.com/openoereb/pyramid_oereb_mfp/).
+
 ### Community communication
 If CI is clean and release is present on both platforms (pypi and dockerhub), communicate to the community -> this is handled via Clemens, send him an e-mail to inform him when everything OK
 
