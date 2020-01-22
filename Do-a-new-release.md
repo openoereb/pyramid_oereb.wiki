@@ -3,7 +3,7 @@
 ### Quality check
 * Be sure to be working on master branch, and do ```git pull```
 * Check release number: Edit ```setup.py``` -> check version number is target number
-* If a new number is needed, choose a version number. To see which version was previously publishedbeen used, do ```pip search pyramid_oereb``` (or check on pypi.org). To see all versions that have been previously published, use the following trick: ```pip install pyramid_oereb==999```
+* If a new number is needed, choose a version number. To see which version was previously published, do ```pip search pyramid_oereb``` (or check on pypi.org). To see all versions that have been previously published, use the following trick: ```pip install pyramid_oereb==999```
 * Delete all local docker images and do a ```make clean-all```
 * Do a ```make serve``` locally and check that json, xml and pdf generation are functional:
   * http://localhost:6543/oereb/extract/reduced/xml/CH113928077734
