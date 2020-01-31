@@ -13,6 +13,10 @@
 * Do a ```make doc```, and check quality of doc (in local browser)
 * Do a ```make checks```
 * Commit doc changes; you can push them right away, unless you are unsure about some points, in which case you can go through the normal pull request process.
+* Check that the package description is OK (and will be accepted by pypi.org) as follows:
+  * Create local packages with ```python3 setup.py sdist bdist_wheel```
+  * Make sure ```twine``` is installed in a current version with ```python3 -m pip install --user --upgrade twine```
+  * Run the check with ```python3 -m twine check dist/*```
 
 ### Set a version tag
 * Check that you are on master branch and up-to-date. 
