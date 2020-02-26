@@ -1,5 +1,10 @@
 ## Doing a new release
 
+* [Official release](#doing-an-official-release)
+* [Testing release](#doing-a-testing-release)
+
+## Doing an official release
+
 ### Quality check
 * Be sure to be working on master branch, and do ```git pull```
 * Check release number: Edit ```setup.py``` -> check version number is target number
@@ -45,4 +50,15 @@ If CI is clean and release is present on both platforms (pypi and dockerhub), co
 ### Troubleshooting
 * If you need to re-do everything, delete the tag by doing 
 ```git tag -d <version-number>; git push origin :refs/tags/<version-number>```
-* When re-doing things, careful, as it may trigger actually useless/confusing Travis CI jobs -> stop them manually, and keep only the one coming from the tag setting
+* When re-doing things, careful, as it may trigger actually useless/confusing Travis CI jobs -> stop them manually, and keep only the one coming from the tag setting$
+
+## Doing a testing release
+1. Register on https://test.pypi.org/ and confirm your email.
+1. On your local source code, switch to the branch you would like to create a test release for, then choose a dev version number (like `1.2.3.dev1`) in `setup.py`.
+1. Build the project.
+1. Follow instructions on https://packaging.python.org/tutorials/packaging-projects/. (Points "Generating distribution archives" and "Upload distribution archives"). On Ubuntu 18, you probably will need to do in addition this to avoid a keyring error: `pip3 install --upgrade keyrings.alt`.
+1. Before uploading to test.pypi.org, check that the dist contains everything you want (check it in the console output when the dist is generated, or in the archive generated into the dist directory)
+
+Now, to use the test version in a project:
+1. Change the setup.py to use the version number of the test release,
+1. Add the following to the pip install command in the Makefile of the project: `--extra-index-url https://test.pypi.org/simple/`
