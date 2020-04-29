@@ -3,3 +3,23 @@
 Here you will find project management information. The documentation of the software in turn is maintained within the project sources and published separately (see project starting page for more information).
 
 * [[Do a new release]]
+
+# The pyramid_oereb user group
+
+| Canton | pyramid_oereb version | web service (Example) | dynamic client (solution) | OEREBlex (API Version) | multilingual | contact | represented by |
+| -------| --------------------- | ----------- | -------------- | ---------------------- | ------------ | ------- | -------------- |
+| Aargau (AG) | ? | ? | ? | Yes (?) | ? | ? | |
+| Appenzell Innerrhoden (AI) | ? | ? | ? | YES (?) | ? | Max Höfer | [GEOINFO](https://www.geoinfo.ch/) |
+| Appenzell Ausserrhoden (AR) | ? | ? | ? | YES (?) | ? | Max Höfer | [GEOINFO](https://www.geoinfo.ch/) |
+| [Basel-Landschaft (BL)](https://www.baselland.ch/politik-und-behorden/direktionen/volkswirtschafts-und-gesundheitsdirektion/amt-fur-geoinformation/geoportal) | 1.4.3 | [Link](https://geoview.bl.ch/main/oereb/extract) ([Link](https://geoview.bl.ch/main/oereb/extract/reduced/json/geometry/CH851282774918)) | [Link](https://geoview.bl.ch/oereb) ([Link](https://geo-bl-ch.gitlab.io/oereb/oereb_client/#!/guide)) | Yes (1.1.1) | No | Clemens Rudert | |
+| Basel-Stadt (BS) | ? | ? | ? | Yes (?) | ? | Guillaume Remy | |
+| Bern (BE) | ? | ? | ? | ? | Yes | Peter Schär | |
+| Graubünden (GR) | ? | ? | ? | Yes (?) | Yes | Cornelia Nussberger | |
+| Glarus (GL) | ? | ? | ? | Yes (?) | No | Peter Staub | |
+| Jura (JU) | ? | ? | ? | No | ? | Marc Iskandar |  |
+| Neuĉhatel (NE) | ? | ? | ? | No | ? | François Voisard | |
+| Schaffhausen (SH) | ? | ? | ? | Yes (?) | ? | Romedi Filli | |
+| Schwyz (SZ) | ? | ? | ? | Yes (?) | ? | Ralph Schuler | |
+| Ticino (TI) | ? | ? | ? | Yes (?) | ? | ? |  |
+| Zug (AG) | ? | ? | ? | Yes (?) | ? | ? |  | 
+| Fürstentum Liechtenstein (FL) |  |  |  |  |  | Peter Jehle | |
