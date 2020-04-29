@@ -6,7 +6,7 @@ Here you will find project management information. The documentation of the soft
 
 # The pyramid_oereb user group
 
-| Canton | pyramid_oereb version | web service (Example) | dynamic client (solution) | OEREBlex (API Version) | multilingual | contact | represented by |
+| Canton | pyramid_oereb Version | Web Service (example) | Dynamic Client (solution) | OEREBlex (API Version) | Multilingual | Contact | Represented By |
 | -------| --------------------- | ----------- | -------------- | ---------------------- | ------------ | ------- | -------------- |
 | Aargau (AG) | ? | ? | ? | Yes (?) | ? | ? | |
 | Appenzell Innerrhoden (AI) | ? | ? | ? | YES (?) | ? | Max Höfer | [GEOINFO](https://www.geoinfo.ch/) |
