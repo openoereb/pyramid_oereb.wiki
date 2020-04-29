@@ -9,8 +9,8 @@ Here you will find project management information. The documentation of the soft
 | Canton | pyramid_oereb Version | Web Service (example) | Dynamic Client (solution) | OEREBlex (API Version) | Multilingual | Contact | Represented By |
 | -------| --------------------- | ----------- | -------------- | ---------------------- | ------------ | ------- | -------------- |
 | Aargau (AG) | ? | ? | ? | Yes (?) | ? | ? | |
-| Appenzell Innerrhoden (AI) | ? | ? | ? | YES (?) | ? | Max Höfer | [GEOINFO](https://www.geoinfo.ch/) |
-| Appenzell Ausserrhoden (AR) | ? | ? | ? | YES (?) | ? | Max Höfer | [GEOINFO](https://www.geoinfo.ch/) |
+| Appenzell Innerrhoden (AI) | ? | ? | ? | Yes (?) | ? | Max Höfer | [GEOINFO](https://www.geoinfo.ch/) |
+| Appenzell Ausserrhoden (AR) | ? | ? | ? | Yes (?) | ? | Max Höfer | [GEOINFO](https://www.geoinfo.ch/) |
 | [Basel-Landschaft (BL)](https://www.baselland.ch/politik-und-behorden/direktionen/volkswirtschafts-und-gesundheitsdirektion/amt-fur-geoinformation/geoportal) | 1.4.3 | [Link](https://geoview.bl.ch/main/oereb/extract) ([Link](https://geoview.bl.ch/main/oereb/extract/reduced/json/geometry/CH851282774918)) | [Link](https://geoview.bl.ch/oereb) ([Link](https://geo-bl-ch.gitlab.io/oereb/oereb_client/#!/guide)) | Yes (1.1.1) | No | Clemens Rudert | |
 | Basel-Stadt (BS) | ? | ? | ? | Yes (?) | ? | Guillaume Remy | |
 | Bern (BE) | ? | ? | ? | ? | Yes | Peter Schär | |
