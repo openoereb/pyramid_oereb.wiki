@@ -17,7 +17,7 @@ Here you will find project management information. The documentation of the soft
 | Graubünden (GR) | ? | ? | ? | Yes (?) | Yes | Cornelia Nussberger | |
 | Glarus (GL) | ? | [Link](https://map.geo.gl.ch/oereb/wsgi/oereb/capabilities)([Link](https:/map.geo.gl.ch/oereb/wsgi/oereb/extract/reduced/json/CH352022786904)) | [Link](https://map.geo.gl.ch/?realty)([Link]) | Yes (1.2.0) | No | Peter Staub | |
 | Jura (JU) | ? | ? | ? | No | ? | Marc Iskandar |  |
-| Neuchâtel (NE) | 1.5.1 | ? | ? | No | ? | François Voisard | |
+| Neuchâtel (NE) | 1.5.1 | [Get EGRID](https://sitn.ne.ch/crdppf/getegrid/xml/NE121234/1234) | [Géoportail du cadastre RDPPF](https://crdppf.ne.ch/) | No | ? | François Voisard | |
 | Schaffhausen (SH) | ? | ? | ? | Yes (?) | ? | Romedi Filli | |
 | Schwyz (SZ) | ? | ? | ? | Yes (?) | ? | Ralph Schuler | |
 | Ticino (TI) | ? | ? | ? | Yes (?) | ? | ? |  |
