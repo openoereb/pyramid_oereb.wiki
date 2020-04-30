@@ -15,7 +15,7 @@ Here you will find project management information. The documentation of the soft
 | Basel-Stadt (BS) | ? | ? | ? | Yes (?) | ? | Guillaume Remy | |
 | Bern (BE) | ? | ? | ? | ? | Yes | Peter Schär | |
 | Graubünden (GR) | ? | ? | ? | Yes (?) | Yes | Cornelia Nussberger | |
-| Glarus (GL) | ? | ? | ? | Yes (?) | No | Peter Staub | |
+| Glarus (GL) | ? | [Link](https://map.geo.gl.ch/oereb/wsgi/oereb/capabilities)([Link](https:/map.geo.gl.ch/oereb/wsgi/oereb/extract/reduced/json/CH352022786904)) | [Link](https://map.geo.gl.ch/?realty)([Link]) | Yes (1.2.0) | No | Peter Staub | |
 | Jura (JU) | ? | ? | ? | No | ? | Marc Iskandar |  |
 | Neuĉhatel (NE) | ? | ? | ? | No | ? | François Voisard | |
 | Schaffhausen (SH) | ? | ? | ? | Yes (?) | ? | Romedi Filli | |
