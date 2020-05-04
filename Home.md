@@ -205,7 +205,7 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub><a href="#">?</a></sub>
-                <sub><a href="#">Link</a>(?)</sub>
+                <sub><a href="#"></a>(?)</sub>
             </td>
             <td>
                 <sub><a href="#">?</a></sub>
@@ -281,7 +281,7 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub><a href="#">?</a></sub>
-                <sub><a href="#">Link</a>(?)</sub>
+                <sub><a href="#"></a>(?)</sub>
             </td>
             <td>
                 <sub><a href="#">?</a></sub>
@@ -611,4 +611,4 @@ Here you will find project management information. The documentation of the soft
             </td>
         </tr>
     </tbody>
-</table>
+</table>    
