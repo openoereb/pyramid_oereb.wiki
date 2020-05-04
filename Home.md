@@ -20,6 +20,6 @@ Here you will find project management information. The documentation of the soft
 | Neuchâtel (NE) | 1.5.1 | [Get EGRID](https://sitn.ne.ch/crdppf/getegrid/xml/NE121234/1234) | [Géoportail du cadastre RDPPF](https://crdppf.ne.ch/) | No | ? | François Voisard | |
 | Schaffhausen (SH) | ? | ? | ? | Yes (?) | ? | Romedi Filli | |
 | Schwyz (SZ) | ? | ? | ? | Yes (?) | ? | Ralph Schuler | |
-| Ticino (TI) | ? | ? | ? | Yes (?) | ? | ? |  |
+| Ticino (TI) | 1.7.3 | [Capabilities](https://cloud.geo.ti.ch/oereb/capabilities) ([Example](https://cloud.geo.ti.ch/oereb/extract/reduced/json/CH190285130721)) | [Link](https://crdpp.geo.ti.ch/?center=2704150,1117550&zoom=17) (?) | Yes (?) | No | Marco Tommasini |  |
 | Zug (AG) | ? | ? | ? | Yes (?) | ? | ? |  | 
 | Fürstentum Liechtenstein (FL) |  |  |  |  |  | Peter Jehle | |
