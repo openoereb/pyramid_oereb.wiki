@@ -34,6 +34,9 @@ Here you will find project management information. The documentation of the soft
                 <sub>Multilingual</sub>
             </th>
             <th>
+                <sub>Contact</sub>
+            </th>
+            <th>
                 <sub>Represented By</sub>
             </th>
             <th>
