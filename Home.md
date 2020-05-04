@@ -167,7 +167,7 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub><a href="https://geoview.bl.ch/oereb">Link</a></sub>
-                <sub><a href="https://geo-bl-ch.gitlab.io/oereb/oereb_client/#!/guide">Link</a>(Link)</sub>
+                <sub><a href="https://geo-bl-ch.gitlab.io/oereb/oereb_client/#!/guide">(Link)</a></sub>
             </td>
             <td>
                 <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
@@ -189,7 +189,425 @@ Here you will find project management information. The documentation of the soft
                 <sub></sub>
             </td>
             <td>
-                <sub>self maintained</sub>
+                <sub>self</sub>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <sub>Basel-Stadt (BS)</sub>
+            </td>
+            <td>
+                <sub>?</sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+                <sub><a href="#">(?)</a></sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+                <sub><a href="#">Link</a>(?)</sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+                <sub>(?)</sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+            </td>
+            <td>
+                <sub>Yes (?)</sub>
+            </td>
+            <td>
+                <sub>?</sub>
+            </td>
+            <td>
+                <sub>Guillaume Remy</sub>
+            </td>
+            <td>
+                <sub></sub>
+            </td>
+            <td>
+                <sub>?</sub>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <sub>Bern (BE)</sub>
+            </td>
+            <td>
+                <sub>1.7.1</sub>
+            </td>
+            <td>
+                <sub><a href="https://www.oereb.apps.be.ch/capabilities">Capabilities</a></sub>
+                <sub><a href="https://www.oereb.apps.be.ch/extract/reduced/json/CH743546874207">(Example)</a></sub>
+            </td>
+            <td>
+                <sub><a href="https://oerebview.apps.be.ch">Link</a></sub>
+                <sub><a href="https://github.com/kanton-bern/oerebViewer">(Link)</a></sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+                <sub>(?)</sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+            </td>
+            <td>
+                <sub>No</sub>
+            </td>
+            <td>
+                <sub>Yes (de/fr)</sub>
+            </td>
+            <td>
+                <sub>Peter Schär</sub>
+            </td>
+            <td>
+                <sub></sub>
+            </td>
+            <td>
+                <sub>?</sub>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <sub>Graubünden (GR)</sub>
+            </td>
+            <td>
+                <sub>1.7.1</sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+                <sub><a href="#">(?)</a></sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+                <sub><a href="#">Link</a>(?)</sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+                <sub>(?)</sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+            </td>
+            <td>
+                <sub>Yes (?)</sub>
+            </td>
+            <td>
+                <sub>Yes</sub>
+            </td>
+            <td>
+                <sub>Cornelia Nussberger</sub>
+            </td>
+            <td>
+                <sub></sub>
+            </td>
+            <td>
+                <sub>?</sub>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <sub>Glarus (GL)</sub>
+            </td>
+            <td>
+                <sub>1.5.2dev20191125</sub>
+            </td>
+            <td>
+                <sub><a href="https://map.geo.gl.ch/oereb/wsgi/oereb/capabilities">Capabilities</a></sub>
+                <sub><a href="https:/map.geo.gl.ch/oereb/wsgi/oereb/extract/reduced/json/CH352022786904">(Example)</a></sub>
+            </td>
+            <td>
+                <sub><a href="https://map.geo.gl.ch/?realty">Link</a></sub>
+                <sub><a href="#">(?)</a></sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+                <sub>(?)</sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+            </td>
+            <td>
+                <sub>Yes (1.2.0)</sub>
+            </td>
+            <td>
+                <sub>No</sub>
+            </td>
+            <td>
+                <sub>Peter Staub</sub>
+            </td>
+            <td>
+                <sub></sub>
+            </td>
+            <td>
+                <sub>?</sub>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <sub>Jura (JU)</sub>
+            </td>
+            <td>
+                <sub>?</sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+                <sub><a href="#">(?)</a></sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+                <sub><a href="#">(?)</a></sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+                <sub>(?)</sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+            </td>
+            <td>
+                <sub>No</sub>
+            </td>
+            <td>
+                <sub>?</sub>
+            </td>
+            <td>
+                <sub>Marc Iskandar</sub>
+            </td>
+            <td>
+                <sub></sub>
+            </td>
+            <td>
+                <sub>?</sub>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <sub>Neuchâtel (NE)</sub>
+            </td>
+            <td>
+                <sub>1.5.1</sub>
+            </td>
+            <td>
+                <sub><a href="https://sitn.ne.ch/crdppf/capabilities">Capabilities</a></sub>
+                <sub><a href="https://sitn.ne.ch/crdppf/extract/reduced/json/CH511235997794">(Example)</a></sub>
+            </td>
+            <td>
+                <sub><a href="https://crdppf.ne.ch/">Géoportail du cadastre RDPPF</a></sub>
+                <sub><a href="#">(?)</a></sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+                <sub>(?)</sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+            </td>
+            <td>
+                <sub>No</sub>
+            </td>
+            <td>
+                <sub>?</sub>
+            </td>
+            <td>
+                <sub>François Voisard</sub>
+            </td>
+            <td>
+                <sub></sub>
+            </td>
+            <td>
+                <sub>self</sub>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <sub>Schaffhausen (SH)</sub>
+            </td>
+            <td>
+                <sub>?</sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+                <sub><a href="#">(?)</a></sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+                <sub><a href="#">(?)</a></sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+                <sub>(?)</sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+            </td>
+            <td>
+                <sub>Yes (?)</sub>
+            </td>
+            <td>
+                <sub>?</sub>
+            </td>
+            <td>
+                <sub>Romedi Filli</sub>
+            </td>
+            <td>
+                <sub></sub>
+            </td>
+            <td>
+                <sub>?</sub>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <sub>Schwyz (SZ)</sub>
+            </td>
+            <td>
+                <sub>?</sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+                <sub><a href="#">(?)</a></sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+                <sub><a href="#">(?)</a></sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+                <sub>(?)</sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+            </td>
+            <td>
+                <sub>Yes (?)</sub>
+            </td>
+            <td>
+                <sub>?</sub>
+            </td>
+            <td>
+                <sub>Ralph Schuler</sub>
+            </td>
+            <td>
+                <sub></sub>
+            </td>
+            <td>
+                <sub>?</sub>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <sub>Ticino (TI)</sub>
+            </td>
+            <td>
+                <sub>1.7.3</sub>
+            </td>
+            <td>
+                <sub><a href="https://cloud.geo.ti.ch/oereb/capabilities">Capabilities</a></sub>
+                <sub><a href="https://cloud.geo.ti.ch/oereb/extract/reduced/json/CH190285130721">(Example)</a></sub>
+            </td>
+            <td>
+                <sub><a href="https://crdpp.geo.ti.ch/?center=2704150,1117550&zoom=17">Link</a></sub>
+                <sub><a href="#">(?)</a></sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+                <sub>(?)</sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+            </td>
+            <td>
+                <sub>Yes (?)</sub>
+            </td>
+            <td>
+                <sub>No</sub>
+            </td>
+            <td>
+                <sub>Marco Tommasini</sub>
+            </td>
+            <td>
+                <sub></sub>
+            </td>
+            <td>
+                <sub>?</sub>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <sub>Zug (AG)</sub>
+            </td>
+            <td>
+                <sub>?</sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+                <sub><a href="#">(?)</a></sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+                <sub><a href="#">(?)</a></sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+                <sub>(?)</sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+            </td>
+            <td>
+                <sub>Yes (?)</sub>
+            </td>
+            <td>
+                <sub>?</sub>
+            </td>
+            <td>
+                <sub>?</sub>
+            </td>
+            <td>
+                <sub></sub>
+            </td>
+            <td>
+                <sub>?</sub>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <sub>Fürstentum Liechtenstein (FL)</sub>
+            </td>
+            <td>
+                <sub>?</sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+                <sub><a href="#">(?)</a></sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+                <sub><a href="#">(?)</a></sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+                <sub>(?)</sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+            </td>
+            <td>
+                <sub>? (?)</sub>
+            </td>
+            <td>
+                <sub>?</sub>
+            </td>
+            <td>
+                <sub>Peter Jehle</sub>
+            </td>
+            <td>
+                <sub></sub>
+            </td>
+            <td>
+                <sub>?</sub>
             </td>
         </tr>
     </tbody>
