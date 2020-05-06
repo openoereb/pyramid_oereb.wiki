@@ -174,7 +174,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>(still integrated version)</sub>
             </td>
             <td>
-                <sub><a href="https://geoview.bl.ch/main/oereb/extract/reduced/pdf/CH851282774918">Link</a></sub>
+                <sub><a href="https://geoview.bl.ch/main/oereb/extract/reduced/pdf/CH851282774918">PDF</a></sub>
             </td>
             <td>
                 <sub>Yes (1.1.1)</sub>
@@ -425,28 +425,28 @@ Here you will find project management information. The documentation of the soft
                 <sub>Schaffhausen (SH)</sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub>1.7.2.dev20200310</sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
+                <sub><a href="https://oereb.geo.sh.ch/oereb/capabilities">Capabilities</a></sub>
+                <sub><a href="https://oereb.geo.sh.ch/oereb/extract/reduced/xml/geometry/CH290873665418">(Example)</a></sub>
+            </td>
+            <td>
+                <sub><a href="https://map.geo.sh.ch">Link</a></sub>
                 <sub><a href="#">(?)</a></sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
-                <sub><a href="#">(?)</a></sub>
-            </td>
-            <td>
-                <sub><a href="#">?</a></sub>
+                <sub><a href="#">xml2pdf Service</a></sub>
                 <sub>(?)</sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
+                <sub><a href="https://oereb.geo.sh.ch/oereb/extract/reduced/pdf/CH290873665418">PDF</a></sub>
             </td>
             <td>
-                <sub>Yes (?)</sub>
+                <sub>Yes (1.2.0)</sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub>No</sub>
             </td>
             <td>
                 <sub>Romedi Filli</sub>
@@ -455,7 +455,7 @@ Here you will find project management information. The documentation of the soft
                 <sub></sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub>self</sub>
             </td>
         </tr>
         <tr>
