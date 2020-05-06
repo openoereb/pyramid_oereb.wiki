@@ -394,21 +394,21 @@ Here you will find project management information. The documentation of the soft
                 <sub><a href="https://sitn.ne.ch/crdppf/extract/reduced/json/CH511235997794">(Example)</a></sub>
             </td>
             <td>
-                <sub><a href="https://crdppf.ne.ch/">Géoportail du cadastre RDPPF</a></sub>
-                <sub><a href="#">(?)</a></sub>
+                <sub><a href="https://crdppf.ne.ch/">Link Geoportal</a></sub>
+                <sub><a href="https://github.com/sitn/crdppf_core">(Link Github)</a></sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
-                <sub>(?)</sub>
+                <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
+                <sub>crdppf_mfp (v2.9.5)</sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
+                <sub><a href="https://sitn.ne.ch/crdppf/printproxy/report/file/12_1234">PDF</a></sub>
             </td>
             <td>
                 <sub>No</sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub>Yes, but not officially maintained</sub>
             </td>
             <td>
                 <sub>François Voisard</sub>
