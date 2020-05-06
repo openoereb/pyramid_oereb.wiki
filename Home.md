@@ -436,7 +436,7 @@ Here you will find project management information. The documentation of the soft
                 <sub><a href="#">(?)</a></sub>
             </td>
             <td>
-                <sub><a href="#">xml2pdf Service</a></sub>
+                <sub><a href="https://github.com/geocloud/oereb_xml_pdf_service">xml2pdf Service</a></sub>
                 <sub>(?)</sub>
             </td>
             <td>
