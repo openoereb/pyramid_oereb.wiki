@@ -433,11 +433,9 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub><a href="https://map.geo.sh.ch">Link</a></sub>
-                <sub><a href="#">(?)</a></sub>
             </td>
             <td>
                 <sub><a href="https://github.com/geocloud/oereb_xml_pdf_service">xml2pdf Service</a></sub>
-                <sub>(?)</sub>
             </td>
             <td>
                 <sub><a href="https://oereb.geo.sh.ch/oereb/extract/reduced/pdf/CH290873665418">PDF</a></sub>
