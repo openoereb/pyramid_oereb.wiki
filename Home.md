@@ -357,7 +357,7 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub><a href="https://geo.jura.ch/crdppf/">Link</a></sub>
-                <sub><a href="https://github.com/sitn/crdppf_core">(Link Github)</a></sub>
+                <sub><a href="https://github.com/SIT-Jura/crdppf">(Link Github)</a></sub>
             </td>
             <td>
                 <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
