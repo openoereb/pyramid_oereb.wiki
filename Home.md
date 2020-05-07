@@ -349,28 +349,28 @@ Here you will find project management information. The documentation of the soft
                 <sub>Jura (JU)</sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub>1.7.3</sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
-                <sub><a href="#">(?)</a></sub>
+                <sub><a href="https://geo.jura.ch/crdppf/capabilities">Capabilities</a></sub>
+                <sub><a href="https://geo.jura.ch/crdppf/extract/reduced/json/CH494474530626">(Example)</a></sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
-                <sub><a href="#">(?)</a></sub>
+                <sub><a href="https://geo.jura.ch/crdppf/">Link</a></sub>
+                <sub><a href="https://github.com/sitn/crdppf_core">(Link Github)</a></sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
-                <sub>(?)</sub>
+                <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
+                <sub>crdppf_mfp (v2.9.5)</sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
+                <sub><a href="https://geo.jura.ch/crdppf/extract/reduced/pdf/CH257044770611">PDF</a></sub>
             </td>
             <td>
                 <sub>No</sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub>No</sub>
             </td>
             <td>
                 <sub>Marc Iskandar</sub>
@@ -379,7 +379,7 @@ Here you will find project management information. The documentation of the soft
                 <sub></sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub>self</sub>
             </td>
         </tr>
         <tr>
