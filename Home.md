@@ -47,37 +47,39 @@ Here you will find project management information. The documentation of the soft
     <tbody>
         <tr>
             <td>
-                <sub>Aargau (AG)</sub>
+                <sub><a href="https://ag.ch/oereb">Aargau (AG)</a></sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub>1.7.3</sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub><a href="https://api.geo.ag.ch/v1/oereb/capabilities/xml">Capabilities</a></sub>
+                <sub><a href="https://api.geo.ag.ch/v1/oereb/extract/reduced/xml/CH449583018718">(Example)</a></sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub><a href="https://apps.geo.ag.ch/oereb/client/?map_x=2656666.000&map_y=1249270.000&map_zoom=2">Link</a></sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
+                <sub>(3.20)</sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub><a href="https://api.geo.ag.ch/v1/oereb/extract/reduced/pdf/CH449583018718">PDF</a></sub>
             </td>
             <td>
-                <sub>Yes (?)</sub>
+                <sub>Yes (1.2.0)</sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub>No</sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub>Thomas Marti / Christian Gamma</sub>
             </td>
             <td>
-                <sub></sub>
+                <sub>-</sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub>self</sub>
             </td>
         </tr>
         <tr>
