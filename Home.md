@@ -534,40 +534,38 @@ Here you will find project management information. The documentation of the soft
         </tr>
         <tr>
             <td>
-                <sub>Zug (AG)</sub>
+                <sub>Zug (ZG)</sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub>1.7.3</sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
-                <sub><a href="#">(?)</a></sub>
+                <sub><a href="https://oereb.zg.ch/ors/capabilities">Capabilities</a></sub>
+                <sub><a href="https://oereb.zg.ch/ors/extract/reduced/xml/geometry/CH616580067755">(Example)</a></sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
-                <sub><a href="#">(?)</a></sub>
+                <sub><a href="https://zugmap.ch/bmcl/?project=ZugMap.ch%20G4&legend=%C3%96REB-Kataster">Link</a></sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
-                <sub>(?)</sub>
+                <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
+                <sub><a href="https://oereb.zg.ch/ors/extract/reduced/pdf/CH616580067755">PDF</a></sub>
             </td>
             <td>
-                <sub>Yes (?)</sub>
+                <sub>Yes (1.2.0)</sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub>No</sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub>Urs Mäder</sub>
             </td>
             <td>
                 <sub></sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub>self</sub>
             </td>
         </tr>
         <tr>
