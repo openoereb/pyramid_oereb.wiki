@@ -275,28 +275,28 @@ Here you will find project management information. The documentation of the soft
                 <sub>Graubünden (GR)</sub>
             </td>
             <td>
-                <sub>1.7.1</sub>
+                <sub>1.7.4</sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
-                <sub><a href="#">(?)</a></sub>
+                <sub><a href="https://oereb.geo.gr.ch/main/oereb/capabilities/xml">Capabilities</a></sub>
+                <sub><a href="https://oereb.geo.gr.ch/main/oereb/extract/reduced/xml/CH367707568524?LANG=de">(Example)</a></sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
-                <sub><a href="#"></a>(?)</sub>
+                <sub><a href="https://oereb.geo.gr.ch">Link</a></sub>
+                <sub><a href="https://github.com/teamnovu/oerebViewer-graubuenden"></a>(Link)</sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
-                <sub>(?)</sub>
+                <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
+                <sub>(1.7.3)</sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
+                <sub><a href="https://oereb.geo.gr.ch/main/oereb/extract/reduced/pdf/CH367707568524?LANG=de">PDF</a></sub>
             </td>
             <td>
-                <sub>Yes (?)</sub>
+                <sub>Yes (1.2.0)</sub>
             </td>
             <td>
-                <sub>Yes</sub>
+                <sub>Yes (de/it/rm)</sub>
             </td>
             <td>
                 <sub>Cornelia Nussberger</sub>
@@ -610,3 +610,4 @@ Here you will find project management information. The documentation of the soft
         </tr>
     </tbody>
 </table>    
+ 
