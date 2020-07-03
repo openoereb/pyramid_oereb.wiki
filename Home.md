@@ -313,7 +313,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>Glarus (GL)</sub>
             </td>
             <td>
-                <sub>1.5.2dev20191125</sub>
+                <sub>1.7.5.dev20200602</sub>
             </td>
             <td>
                 <sub><a href="https://map.geo.gl.ch/oereb/wsgi/oereb/capabilities">Capabilities</a></sub>
@@ -463,7 +463,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>Schwyz (SZ)</sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub>1.7.4</sub>
             </td>
             <td>
                 <sub><a href="#">?</a></sub>
