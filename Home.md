@@ -185,7 +185,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>No</sub>
             </td>
             <td>
-                <sub>Clemens Rudert</sub>
+                <sub>Michael Müller</sub>
             </td>
             <td>
                 <sub></sub>
