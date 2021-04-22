@@ -575,7 +575,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>Fürstentum Liechtenstein (FL)</sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub>1.9.0</sub>
             </td>
             <td>
                 <sub><a href="#">?</a></sub>
