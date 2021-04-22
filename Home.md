@@ -363,7 +363,7 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
-                <sub>(1.7.1)</sub>
+                <sub>(1.7.6)</sub>
             </td>
             <td>
                 <sub><a href="https://geo.jura.ch/crdppf/extract/reduced/pdf/CH257044770611">PDF</a></sub>
@@ -389,7 +389,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>Neuchâtel (NE)</sub>
             </td>
             <td>
-                <sub>1.7.6</sub>
+                <sub>1.7.4</sub>
             </td>
             <td>
                 <sub><a href="https://sitn.ne.ch/crdppf/capabilities">Capabilities</a></sub>
