@@ -248,8 +248,8 @@ Here you will find project management information. The documentation of the soft
                 <sub><a href="https://github.com/kanton-bern/oerebViewer">(Link)</a></sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
-                <sub>(?)</sub>
+                <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
+                <sub>(1.7.1)</sub>
             </td>
             <td>
                 <sub><a href="#">?</a></sub>
