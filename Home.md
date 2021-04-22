@@ -463,7 +463,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>Schwyz (SZ)</sub>
             </td>
             <td>
-                <sub>1.7.4</sub>
+                <sub>1.8.x</sub>
             </td>
             <td>
                 <sub><a href="#">?</a></sub>
