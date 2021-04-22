@@ -199,7 +199,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>Basel-Stadt (BS)</sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub>1.8.1</sub>
             </td>
             <td>
                 <sub><a href="#">?</a></sub>
