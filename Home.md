@@ -389,7 +389,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>Neuchâtel (NE)</sub>
             </td>
             <td>
-                <sub>1.5.1</sub>
+                <sub>1.7.4</sub>
             </td>
             <td>
                 <sub><a href="https://sitn.ne.ch/crdppf/capabilities">Capabilities</a></sub>
