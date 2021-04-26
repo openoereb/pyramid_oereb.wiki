@@ -372,7 +372,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>No</sub>
             </td>
             <td>
-                <sub>No</sub>
+                <sub>Yes, only the basics in the dynamic client</sub>
             </td>
             <td>
                 <sub>Marc Iskandar</sub>
