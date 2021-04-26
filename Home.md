@@ -202,34 +202,34 @@ Here you will find project management information. The documentation of the soft
                 <sub>1.8.1</sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
-                <sub><a href="#">(?)</a></sub>
+                <sub><a href="https://api.oereb.bs.ch/capabilities">Capabilities</a></sub>
+                <sub><a href="https://api.oereb.bs.ch/extract/reduced/json/CH198970136775">(Example)</a></sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
+                <sub><a href="https://oereb.bs.ch">Link</a></sub>
                 <sub><a href="#"></a>(?)</sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
-                <sub>(?)</sub>
+                <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
+                <sub>(Version 1.8.0)</sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
+                <sub><a href="https://api.oereb.bs.ch/extract/reduced/pdf/CH198970136775">PDF</a></sub>
             </td>
             <td>
-                <sub>Yes (?)</sub>
+                <sub>No</sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub>No</sub>
             </td>
             <td>
-                <sub>Guillaume Remy</sub>
+                <sub>Anne Maier, Guillaume Remy</sub>
             </td>
             <td>
                 <sub></sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub>self</sub>
             </td>
         </tr>
         <tr>
