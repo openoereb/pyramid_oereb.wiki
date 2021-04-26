@@ -424,6 +424,43 @@ Here you will find project management information. The documentation of the soft
         </tr>
         <tr>
             <td>
+                <sub>St.Gallen (SG)</sub>
+            </td>
+            <td>
+                <sub>1.9.0</sub>
+            </td>
+            <td>
+                <sub><a href=#">?</a></sub>
+                <sub><a href="#">(?)</a></sub>
+            </td>
+            <td>
+                <sub><a href="#">?</a></sub>
+                <sub>(?)</sub>
+            </td>
+            <td>
+                <sub>? (?)</sub>
+            </td>
+            <td>
+                <sub>?</sub>
+            </td>
+            <td>
+                <sub>Yes (1.2.0)</sub>
+            </td>
+            <td>
+                <sub>No</sub>
+            </td>
+            <td>
+                <sub>Maximilian Höfer</sub>
+            </td>
+            <td>
+                <sub><a href="https://www.geoinfo.ch/">GEOINFO</a></sub>
+            </td>
+            <td>
+                <sub>?</sub>
+            </td>
+        </tr>
+        <tr>
+            <td>
                 <sub>Schaffhausen (SH)</sub>
             </td>
             <td>
