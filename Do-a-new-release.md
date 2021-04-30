@@ -45,7 +45,7 @@ Set release notes in GitHub user interface:
 If changes affected the Mapfish Print proxy, print configuration file, or the templates, create a new tag and release with the same name at [openoereb/pyramid_oereb_mfp](https://github.com/openoereb/pyramid_oereb_mfp/).
 
 ### Community communication
-If CI is clean and release is present on both platforms (pypi and dockerhub), communicate to the community -> this is handled via Clemens, send him an e-mail to inform him when everything OK
+If CI is clean and release is present on both platforms (pypi and dockerhub), communicate to the community -> this is handled via Project Steering Committee, send them an e-mail to inform them when everything OK
 
 ### Troubleshooting
 * If you need to re-do everything, delete the tag by doing 
