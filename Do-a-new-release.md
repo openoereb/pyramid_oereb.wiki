@@ -13,7 +13,7 @@
 * Do a ```make serve``` locally and check that json, xml and pdf generation are functional:
   * http://localhost:6543/oereb/extract/reduced/xml/CH113928077734
   * http://localhost:6543/oereb/extract/reduced/json/CH113928077734
-  * http://localhost:6543/oereb/extract/reduced/pdf/CH113928077734
+  * http://localhost:6543/oereb/extract/reduced/pdf/CH113928077734 (requires current running instance of https://github.com/openoereb/pyramid_oereb_mfp)
 * Update migration notes (file ```doc/source/changes.rst```), if applicable, and edit the changelog (file ```CHANGES.rst```)
 * Do a ```make doc```, and check quality of doc (in local browser)
 * Do a ```make checks```
