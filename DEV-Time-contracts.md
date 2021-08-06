@@ -7,6 +7,6 @@ Failing Tests (and they are allowed to fail for DEV-Time):
      - `test_legend_entry.py::test_parse` 
      - `test_public_law_restriction.py::test_parse`
      - `test_federal_topic.py::test_load`
-- Test `test_mapfish_print.py::test_mapfish_print_entire_extract` (2x)
+- Test `test_mapfish_print.py::test_mapfish_print_entire_extract` (1x) https://github.com/openoereb/pyramid_oereb/issues/1288
 
 Total allowed failing tests: 7x
