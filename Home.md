@@ -538,7 +538,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>Ticino (TI)</sub>
             </td>
             <td>
-                <sub>1.9.0</sub>
+                <sub>1.9.2</sub>
             </td>
             <td>
                 <sub><a href="https://cloud.geo.ti.ch/oereb/capabilities">Capabilities</a></sub>
@@ -556,7 +556,7 @@ Here you will find project management information. The documentation of the soft
                 <sub><a href="#">?</a></sub>
             </td>
             <td>
-                <sub>Yes (?)</sub>
+                <sub>No</sub>
             </td>
             <td>
                 <sub>No</sub>
