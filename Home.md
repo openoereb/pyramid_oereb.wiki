@@ -87,7 +87,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>Appenzell Innerrhoden (AI)</sub>
             </td>
             <td>
-                <sub>1.7.3</sub>
+                <sub>1.9.2</sub>
             </td>
             <td>
                 <sub><a href="https://oereb.ai.ch/ktai/wsgi/oereb/capabilities">Capabilities</a></sub>
@@ -124,7 +124,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>Appenzell Ausserrhoden (AR)</sub>
             </td>
             <td>
-                <sub>1.7.3</sub>
+                <sub>1.9.2</sub>
             </td>
             <td>
                 <sub><a href="https://www.oereb.ar.ch/ktar/wsgi/oereb/capabilities">Capabilities</a></sub>
