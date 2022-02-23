@@ -500,7 +500,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>Schwyz (SZ)</sub>
             </td>
             <td>
-                <sub>2.0.06b</sub>
+                <sub>2.0.0.6b</sub>
             </td>
             <td>
                 <sub><a href="#">?</a></sub>
