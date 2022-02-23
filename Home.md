@@ -237,7 +237,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>Bern (BE)</sub>
             </td>
             <td>
-                <sub>1.7.1</sub>
+                <sub>1.8.0</sub>
             </td>
             <td>
                 <sub><a href="https://www.oereb.apps.be.ch/capabilities">Capabilities</a></sub>
@@ -427,7 +427,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>St.Gallen (SG)</sub>
             </td>
             <td>
-                <sub>1.9.0</sub>
+                <sub>1.9.2</sub>
             </td>
             <td>
                 <sub><a href=#">?</a></sub>
@@ -464,7 +464,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>Schaffhausen (SH)</sub>
             </td>
             <td>
-                <sub>1.7.2.dev20200310</sub>
+                <sub>1.9.2</sub>
             </td>
             <td>
                 <sub><a href="https://oereb.geo.sh.ch/oereb/capabilities">Capabilities</a></sub>
@@ -500,7 +500,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>Schwyz (SZ)</sub>
             </td>
             <td>
-                <sub>1.8.x</sub>
+                <sub>2.0.06b</sub>
             </td>
             <td>
                 <sub><a href="#">?</a></sub>
@@ -576,7 +576,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>Zug (ZG)</sub>
             </td>
             <td>
-                <sub>1.8.1</sub>
+                <sub>1.9.1</sub>
             </td>
             <td>
                 <sub><a href="https://oereb.zg.ch/ors/capabilities">Capabilities</a></sub>
