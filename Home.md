@@ -57,7 +57,7 @@ Here you will find project management information. The documentation of the soft
                 <sub><a href="https://api.geo.ag.ch/v1/oereb/extract/reduced/xml/CH449583018718">(Example)</a></sub>
             </td>
             <td>
-                <sub><a href="https://apps.geo.ag.ch/oereb/client/?map_x=2656666.000&map_y=1249270.000&map_zoom=2">Link</a></sub>
+                <sub><a href="https://apps.geo.ag.ch/oereb/client/?map_x=2656666.000&map_y=1249270.000&map_zoom=2">Client</a></sub>
             </td>
             <td>
                 <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
@@ -87,24 +87,25 @@ Here you will find project management information. The documentation of the soft
                 <sub>Appenzell Innerrhoden (AI)</sub>
             </td>
             <td>
-                <sub>1.9.2</sub>
+                <sub>2.2.2</sub>
             </td>
             <td>
-                <sub><a href="https://oereb.ai.ch/ktai/wsgi/oereb/capabilities">Capabilities</a></sub>
-                <sub><a href="https://oereb.ai.ch/ktai/wsgi/oereb/extract/reduced/xml/CH653859774184">(Example)</a></sub>
+                <sub><a href="https://oereb.ai.ch/ktai/wsgi/oereb/capabilities/xml">Capabilities</a></sub>
+                <sub><a href="https://oereb.ai.ch/ktai/wsgi/oereb/extract/xml?EGRID=CH274177695915">(Example)</a></sub>
             </td>
             <td>
-                <sub><a href="https://www.oereb.ai.ch/">Link</a></sub>
-                <sub>(?)</sub>
+                <sub><a href="https://oereb.ai.ch/">Client</a></sub>
+                <sub><a href="https://oereb.ai.ch/ktai/wsgi/oereb/extract/url?EGRID=CH274177695915">(Example)</a></sub>
             </td>
             <td>
-                <sub>? (?)</sub>
+                <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
+                <sub>(1.9.0)</sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub><a href="https://oereb.ai.ch/ktai/wsgi/oereb/extract/pdf?EGRID=CH274177695915">PDF</sub>
             </td>
             <td>
-                <sub>Yes (1.2.0)</sub>
+                <sub>Yes (1.2.2)</sub>
             </td>
             <td>
                 <sub>No</sub>
@@ -113,10 +114,10 @@ Here you will find project management information. The documentation of the soft
                 <sub>Maximilian Höfer</sub>
             </td>
             <td>
-                <sub><a href="https://www.geoinfo.ch/">GEOINFO</a></sub>
+                <sub>Maximilian Höfer</sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub><a href="https://www.geoinfo.ch/">GEOINFO</a></sub>
             </td>
         </tr>
         <tr>
@@ -124,24 +125,25 @@ Here you will find project management information. The documentation of the soft
                 <sub>Appenzell Ausserrhoden (AR)</sub>
             </td>
             <td>
-                <sub>1.9.2</sub>
+                <sub>2.2.2</sub>
             </td>
             <td>
-                <sub><a href="https://www.oereb.ar.ch/ktar/wsgi/oereb/capabilities">Capabilities</a></sub>
-                <sub><a href="https://www.oereb.ar.ch/ktar/wsgi/oereb/extract/reduced/xml/CH507735091315">(Example)</a></sub>
+                <sub><a href="https://www.oereb.ar.ch/ktar/wsgi/oereb/capabilities/xml">Capabilities</a></sub>
+                <sub><a href="https://www.oereb.ar.ch/ktar/wsgi/oereb/extract/xml?EGRID=CH507735091315">(Example)</a></sub>
             </td>
             <td>
-                <sub><a href="https://www.oereb.ar.ch/">Link</a></sub>
-                <sub>(?)</sub>
+                <sub><a href="https://oereb.ar.ch">Client</a></sub>
+                <sub><a href="https://oereb.ar.ch/ktar/wsgi/oereb/extract/url?EGRID=CH507735091315">(Example)</a></sub>
             </td>
             <td>
-                <sub>? (?)</sub>
+                <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
+                <sub>(1.9.0)</sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub><a href="https://www.oereb.ar.ch/ktar/wsgi/oereb/extract/pdf?EGRID=CH507735091315">PDF</a></sub>
             </td>
             <td>
-                <sub>Yes (1.2.0)</sub>
+                <sub>Yes (1.2.2)</sub>
             </td>
             <td>
                 <sub>No</sub>
@@ -150,10 +152,10 @@ Here you will find project management information. The documentation of the soft
                 <sub>Maximilian Höfer</sub>
             </td>
             <td>
-                <sub><a href="https://www.geoinfo.ch/">GEOINFO</a></sub>
+                <sub>Maximilian Höfer</sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub><a href="https://www.geoinfo.ch/">GEOINFO</a></sub>
             </td>
         </tr>
         <tr>
@@ -168,7 +170,7 @@ Here you will find project management information. The documentation of the soft
                 <sub><a href="https://geoview.bl.ch/main/oereb/extract/reduced/json/geometry/CH851282774918">(Example)</a></sub>
             </td>
             <td>
-                <sub><a href="https://geoview.bl.ch/oereb">Link</a></sub>
+                <sub><a href="https://geoview.bl.ch/oereb">Client</a></sub>
                 <sub><a href="https://geo-bl-ch.gitlab.io/oereb/oereb_client/#!/guide">(Link)</a></sub>
             </td>
             <td>
@@ -199,22 +201,22 @@ Here you will find project management information. The documentation of the soft
                 <sub>Basel-Stadt (BS)</sub>
             </td>
             <td>
-                <sub>1.8.1</sub>
+                <sub>2.2.1</sub>
             </td>
             <td>
-                <sub><a href="https://api.oereb.bs.ch/capabilities">Capabilities</a></sub>
-                <sub><a href="https://api.oereb.bs.ch/extract/reduced/json/CH198970136775">(Example)</a></sub>
+                <sub><a href="https://api.oereb.bs.ch/capabilities/xml">Capabilities</a></sub>
+                <sub><a href="https://api.oereb.bs.ch/extract/xml/?EGRID=CH116790897231">(Example)</a></sub>
             </td>
             <td>
-                <sub><a href="https://oereb.bs.ch">Link</a></sub>
-                <sub><a href="#"></a>(?)</sub>
+                <sub><a href="https://oereb.bs.ch">Client</a></sub>
+                <sub><a href="https://api.oereb.bs.ch/extract/url/?EGRID=CH198970136775">(Example)</a></sub>
             </td>
             <td>
                 <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
-                <sub>(Version 1.8.0)</sub>
+                <sub>(Version 1.9.0)</sub>
             </td>
             <td>
-                <sub><a href="https://api.oereb.bs.ch/extract/reduced/pdf/CH198970136775">PDF</a></sub>
+                <sub><a href="https://api.oereb.bs.ch/extract/pdf/?EGRID=CH198970136775">PDF</a></sub>
             </td>
             <td>
                 <sub>No</sub>
@@ -244,7 +246,7 @@ Here you will find project management information. The documentation of the soft
                 <sub><a href="https://www.oereb.apps.be.ch/extract/reduced/json/CH743546874207">(Example)</a></sub>
             </td>
             <td>
-                <sub><a href="https://oerebview.apps.be.ch">Link</a></sub>
+                <sub><a href="https://oerebview.apps.be.ch">Client</a></sub>
                 <sub><a href="https://github.com/kanton-bern/oerebViewer">(Link)</a></sub>
             </td>
             <td>
@@ -282,7 +284,7 @@ Here you will find project management information. The documentation of the soft
                 <sub><a href="https://oereb.geo.gr.ch/main/oereb/extract/reduced/xml/CH367707568524?LANG=de">(Example)</a></sub>
             </td>
             <td>
-                <sub><a href="https://oereb.geo.gr.ch">Link</a></sub>
+                <sub><a href="https://oereb.geo.gr.ch">Client</a></sub>
                 <sub><a href="https://github.com/teamnovu/oerebViewer-graubuenden"></a>(Link)</sub>
             </td>
             <td>
@@ -320,7 +322,7 @@ Here you will find project management information. The documentation of the soft
                 <sub><a href="https:/map.geo.gl.ch/oereb/wsgi/oereb/extract/reduced/json/CH352022786904">(Example)</a></sub>
             </td>
             <td>
-                <sub><a href="https://map.geo.gl.ch/?realty">Link</a></sub>
+                <sub><a href="https://map.geo.gl.ch/?realty">Client</a></sub>
                 <sub><a href="#">(?)</a></sub>
             </td>
             <td>
@@ -358,7 +360,7 @@ Here you will find project management information. The documentation of the soft
                 <sub><a href="https://geo.jura.ch/crdppf/extract/reduced/json/CH494474530626">(Example)</a></sub>
             </td>
             <td>
-                <sub><a href="https://geo.jura.ch/crdppf/">Link</a></sub>
+                <sub><a href="https://geo.jura.ch/crdppf/">Client</a></sub>
                 <sub><a href="https://github.com/SIT-Jura/crdppf">(Link Github)</a></sub>
             </td>
             <td>
@@ -427,24 +429,25 @@ Here you will find project management information. The documentation of the soft
                 <sub>St.Gallen (SG)</sub>
             </td>
             <td>
-                <sub>1.9.2</sub>
+                <sub>2.2.2</sub>
             </td>
             <td>
-                <sub><a href=#">?</a></sub>
-                <sub><a href="#">(?)</a></sub>
+                <sub><a href="https://oereb.geo.sg.ch/ktsg/wsgi/oereb/capabilities/xml">Capabilites</a></sub>
+                <sub><a href="https://oereb.geo.sg.ch/ktsg/wsgi/oereb/extract/xml?EGRID=CH297977929184">(Example)</a></sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
-                <sub>(?)</sub>
+                <sub><a href="https://oereb.geo.sg.ch/">Client</a></sub>
+                <sub><a href="https://oereb.geo.sg.ch/ktsg/wsgi/oereb/extract/url?EGRID=CH297977929184">(Example)</sub>
             </td>
             <td>
-                <sub>? (?)</sub>
+                <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
+                <sub>(1.9.0)</sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub><a href="https://oereb.geo.sg.ch/ktsg/wsgi/oereb/extract/pdf?EGRID=CH297977929184">PDF</a></sub>
             </td>
             <td>
-                <sub>Yes (1.2.0)</sub>
+                <sub>Yes (1.2.2)</sub>
             </td>
             <td>
                 <sub>No</sub>
@@ -453,10 +456,10 @@ Here you will find project management information. The documentation of the soft
                 <sub>Maximilian Höfer</sub>
             </td>
             <td>
-                <sub><a href="https://www.geoinfo.ch/">GEOINFO</a></sub>
+                <sub>Maximilian Höfer</sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub><a href="https://www.geoinfo.ch/">GEOINFO</a></sub>
             </td>
         </tr>
         <tr>
