@@ -163,25 +163,25 @@ Here you will find project management information. The documentation of the soft
                 <sub><a href="https://www.baselland.ch/politik-und-behorden/direktionen/volkswirtschafts-und-gesundheitsdirektion/amt-fur-geoinformation/geoportal">Basel-Landschaft (BL)</a></sub>
             </td>
             <td>
-                <sub>1.4.3</sub>
+                <sub>2.2.5</sub>
             </td>
             <td>
-                <sub><a href="https://geoview.bl.ch/main/oereb/capabilities">Capabilities</a></sub>
-                <sub><a href="https://geoview.bl.ch/main/oereb/extract/reduced/json/geometry/CH851282774918">(Example)</a></sub>
+                <sub><a href="https://oereb.geo.bl.ch/capabilities/xml">Capabilities</a></sub>
+                <sub><a href="https://oereb.geo.bl.ch/extract/xml/?egrid=CH238278492791">(Example)</a></sub>
             </td>
             <td>
-                <sub><a href="https://geoview.bl.ch/oereb">Client</a></sub>
-                <sub><a href="https://geo-bl-ch.gitlab.io/oereb/oereb_client/#!/guide">(Link)</a></sub>
+                <sub><a href="https://oereb.geo.bl.ch">Client</a></sub>
+                <sub><a href="https://oereb.geo.bl.ch/extract/url/?egrid=CH238278492791">(Link)</a></sub>
             </td>
             <td>
                 <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
-                <sub>(still integrated version)</sub>
+                <sub>v2.2.5</sub>
             </td>
             <td>
-                <sub><a href="https://geoview.bl.ch/main/oereb/extract/reduced/pdf/CH851282774918">PDF</a></sub>
+                <sub><a href="https://oereb.geo.bl.ch/extract/pdf/?egrid=CH238278492791">PDF</a></sub>
             </td>
             <td>
-                <sub>Yes (1.1.1)</sub>
+                <sub>Yes (1.2.2)</sub>
             </td>
             <td>
                 <sub>No</sub>
@@ -201,7 +201,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>Basel-Stadt (BS)</sub>
             </td>
             <td>
-                <sub>2.2.1</sub>
+                <sub>2.2.3</sub>
             </td>
             <td>
                 <sub><a href="https://api.oereb.bs.ch/capabilities/xml">Capabilities</a></sub>
@@ -213,7 +213,7 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
-                <sub>(Version 1.9.0)</sub>
+                <sub>(Version 2.2.5)</sub>
             </td>
             <td>
                 <sub><a href="https://api.oereb.bs.ch/extract/pdf/?EGRID=CH198970136775">PDF</a></sub>
@@ -353,11 +353,11 @@ Here you will find project management information. The documentation of the soft
                 <sub>Jura (JU)</sub>
             </td>
             <td>
-                <sub>1.7.6</sub>
+                <sub>2.2.5</sub>
             </td>
             <td>
-                <sub><a href="https://geo.jura.ch/crdppf/capabilities">Capabilities</a></sub>
-                <sub><a href="https://geo.jura.ch/crdppf/extract/reduced/json/CH494474530626">(Example)</a></sub>
+                <sub><a href="https://geo.jura.ch/crdppf_server/capabilities/xml">Capabilities</a></sub>
+                <sub><a href="https://geo.jura.ch/crdppf_server/extract/xml?EGRID=CH285944067416">(Example)</a></sub>
             </td>
             <td>
                 <sub><a href="https://geo.jura.ch/crdppf/">Client</a></sub>
@@ -365,16 +365,16 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
-                <sub>(1.7.6)</sub>
+                <sub>(2.2.5)</sub>
             </td>
             <td>
-                <sub><a href="https://geo.jura.ch/crdppf/extract/reduced/pdf/CH257044770611">PDF</a></sub>
+                <sub><a href="https://geo.jura.ch/crdppf_server/extract/pdf?EGRID=CH285944067416">PDF</a></sub>
             </td>
             <td>
                 <sub>No</sub>
             </td>
             <td>
-                <sub>Yes, only the basics in the dynamic client</sub>
+                <sub>No</sub>
             </td>
             <td>
                 <sub>Marc Iskandar</sub>
@@ -541,37 +541,37 @@ Here you will find project management information. The documentation of the soft
                 <sub>Ticino (TI)</sub>
             </td>
             <td>
-                <sub>1.9.2</sub>
+                <sub>2.2.4</sub>
             </td>
             <td>
-                <sub><a href="https://cloud.geo.ti.ch/oereb/capabilities">Capabilities</a></sub>
-                <sub><a href="https://cloud.geo.ti.ch/oereb/extract/reduced/json/CH190285130721">(Example)</a></sub>
+                <sub><a href="https://map.geo.ti.ch/oereb2/capabilities/xml/">Capabilities</a></sub>
+                <sub><a href="https://map.geo.ti.ch/oereb2/extract/xml/?egrid=CH270787210274">(Example)</a></sub>
             </td>
             <td>
-                <sub><a href="https://crdpp.geo.ti.ch/?center=2704150,1117550&zoom=17">Link</a></sub>
-                <sub><a href="#">(?)</a></sub>
+                <sub><a href="crdpp.geo.ti.ch">Link</a></sub>
+                <sub><a href="https://map.geo.ti.ch/oereb2/extract/url/?egrid=CH270787210274">(Example)</a></sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
-                <sub>(?)</sub>
+                <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
+                <sub>v3.28</sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
-            </td>
-            <td>
-                <sub>No</sub>
+                <sub><a href="https://map.geo.ti.ch/oereb2/extract/pdf/?egrid=CH270787210274">Link</a></sub>
             </td>
             <td>
                 <sub>No</sub>
             </td>
             <td>
-                <sub>Marco Tommasini</sub>
+                <sub>No</sub>
+            </td>
+            <td>
+                <sub><a href="mailto:marco.tommasini@ti.ch">Marco Tommasini</a></sub>
             </td>
             <td>
                 <sub></sub>
             </td>
             <td>
-                <sub>self</sub>
+                <sub><a href="mailto:luca.lopomo@ti.ch">Luca Lopomo</a></sub>
             </td>
         </tr>
         <tr>
