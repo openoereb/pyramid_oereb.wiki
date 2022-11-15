@@ -87,7 +87,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>Appenzell Innerrhoden (AI)</sub>
             </td>
             <td>
-                <sub>2.2.2</sub>
+                <sub>2.2.5</sub>
             </td>
             <td>
                 <sub><a href="https://oereb.ai.ch/ktai/wsgi/oereb/capabilities/xml">Capabilities</a></sub>
@@ -125,7 +125,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>Appenzell Ausserrhoden (AR)</sub>
             </td>
             <td>
-                <sub>2.2.2</sub>
+                <sub>2.2.5</sub>
             </td>
             <td>
                 <sub><a href="https://www.oereb.ar.ch/ktar/wsgi/oereb/capabilities/xml">Capabilities</a></sub>
@@ -239,22 +239,22 @@ Here you will find project management information. The documentation of the soft
                 <sub>Bern (BE)</sub>
             </td>
             <td>
-                <sub>1.8.0</sub>
+                <sub>2.2.5</sub>
             </td>
             <td>
-                <sub><a href="https://www.oereb.apps.be.ch/capabilities">Capabilities</a></sub>
-                <sub><a href="https://www.oereb.apps.be.ch/extract/reduced/json/CH743546874207">(Example)</a></sub>
+                <sub><a href="https://www.oereb2.apps.be.ch/capabilities/xml">Capabilities</a></sub>
+                <sub><a href="https://www.oereb2.apps.be.ch/extract/xml?egrid=CH173510804618">(Example)</a></sub>
             </td>
             <td>
                 <sub><a href="https://oerebview.apps.be.ch">Client</a></sub>
-                <sub><a href="https://github.com/kanton-bern/oerebViewer">(Link)</a></sub>
+                <sub><a href="https://www.oereb2.apps.be.ch/extract/url?egrid=CH173510804618">(Link)</a></sub>
             </td>
             <td>
                 <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
-                <sub>(1.7.1)</sub>
+                <sub>(2.2.5)</sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
+                <sub><a href="https://www.oereb2.apps.be.ch/extract/pdf?egrid=CH173510804618 ">PDF</a></sub>
             </td>
             <td>
                 <sub>No</sub>
@@ -269,7 +269,7 @@ Here you will find project management information. The documentation of the soft
                 <sub></sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub>self</sub>
             </td>
         </tr>
         <tr>
@@ -429,7 +429,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>St.Gallen (SG)</sub>
             </td>
             <td>
-                <sub>2.2.2</sub>
+                <sub>2.2.5</sub>
             </td>
             <td>
                 <sub><a href="https://oereb.geo.sg.ch/ktsg/wsgi/oereb/capabilities/xml">Capabilites</a></sub>
