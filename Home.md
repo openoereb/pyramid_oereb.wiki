@@ -277,37 +277,37 @@ Here you will find project management information. The documentation of the soft
                 <sub>Graubünden (GR)</sub>
             </td>
             <td>
-                <sub>1.8.1</sub>
+                <sub>2.2.3</sub>
             </td>
             <td>
-                <sub><a href="https://oereb.geo.gr.ch/main/oereb/capabilities/xml">Capabilities</a></sub>
-                <sub><a href="https://oereb.geo.gr.ch/main/oereb/extract/reduced/xml/CH367707568524?LANG=de">(Example)</a></sub>
+                <sub><a href="https://oereb.geo.gr.ch/oereb/capabilities/xml">Capabilities</a></sub>
+                <sub><a href="https://oereb.geo.gr.ch/oereb/extract/xml?EGRID=CH367786689741">(Example)</a></sub>
             </td>
             <td>
                 <sub><a href="https://oereb.geo.gr.ch">Client</a></sub>
-                <sub><a href="https://github.com/teamnovu/oerebViewer-graubuenden"></a>(Link)</sub>
+                <sub><a href="https://oereb.geo.gr.ch/oereb/extract/url?EGRID=CH367786689741"></a>(Link)</sub>
             </td>
             <td>
                 <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
-                <sub>(1.8.1)</sub>
+                <sub>(3.2.8)</sub>
             </td>
             <td>
-                <sub><a href="https://oereb.geo.gr.ch/main/oereb/extract/reduced/pdf/CH367707568524?LANG=de">PDF</a></sub>
+                <sub><a href="https://oereb.geo.gr.ch/oereb/extract/pdf?EGRID=CH367786689741">PDF</a></sub>
             </td>
             <td>
-                <sub>Yes (1.2.0)</sub>
+                <sub>Yes (1.2.2)</sub>
             </td>
             <td>
                 <sub>Yes (de/it/rm)</sub>
             </td>
             <td>
-                <sub>Cornelia Nussberger</sub>
+                <sub>Mira Weirather</sub>
             </td>
             <td>
                 <sub></sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub>Self</sub>
             </td>
         </tr>
         <tr>
@@ -391,22 +391,22 @@ Here you will find project management information. The documentation of the soft
                 <sub>Neuchâtel (NE)</sub>
             </td>
             <td>
-                <sub>1.7.4</sub>
+                <sub>2.2.5</sub>
             </td>
             <td>
-                <sub><a href="https://sitn.ne.ch/crdppf/capabilities">Capabilities</a></sub>
-                <sub><a href="https://sitn.ne.ch/crdppf/extract/reduced/json/CH511235997794">(Example)</a></sub>
+                <sub><a href="https://sitn.ne.ch/crdppf/capabilities/xml">Capabilities</a></sub>
+                <sub><a href="https://sitn.ne.ch/crdppf/extract/xml/?egrid=CH848749790063">(Example)</a></sub>
             </td>
             <td>
-                <sub><a href="https://crdppf.ne.ch/">Link Geoportal</a></sub>
+                <sub><a href="https://sitn.ne.ch/crdppf/">Link Geoportal</a></sub>
                 <sub><a href="https://github.com/sitn/crdppf_core">(Link Github)</a></sub>
             </td>
             <td>
                 <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
-                <sub>crdppf_mfp (v2.9.5)</sub>
+                <sub>Pyramid_oereb_mfp 2.2.5 (mfp 3.29.4)</sub>
             </td>
             <td>
-                <sub><a href="https://sitn.ne.ch/crdppf/printproxy/report/file/12_1234">PDF</a></sub>
+                <sub><a href="https://sitn.ne.ch/crdppf/extract/pdf/?egrid=CH848749790063">PDF</a></sub>
             </td>
             <td>
                 <sub>No</sub>
