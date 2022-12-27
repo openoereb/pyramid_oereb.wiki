@@ -21,6 +21,7 @@
   * Make sure ```python3-setuptools``` and ```python3-pip``` packages are installed. Then, make sure ```twine``` is installed in a current version with ```python3 -m pip install --user --upgrade twine```
   * Create local packages with ```python3 setup.py sdist bdist_wheel```
   * Run the check with ```python3 -m twine check dist/*```
+  * If you get an error with the ```.rst```, you can use the Python package ```rstcheck``` to get a full list of issues.
 * Commit doc changes; you can push them right away, unless you are unsure about some points, in which case you can go through the normal pull request process.
 
 ### Set a version tag
