@@ -301,7 +301,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>Yes (de/it/rm)</sub>
             </td>
             <td>
-                <sub>Mira Weirather</sub>
+                <sub>Mira Weirather & Cornelia Nussberger</sub>
             </td>
             <td>
                 <sub></sub>
