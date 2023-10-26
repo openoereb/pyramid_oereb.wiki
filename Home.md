@@ -201,7 +201,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>Basel-Stadt (BS)</sub>
             </td>
             <td>
-                <sub>2.2.3</sub>
+                <sub>2.2.6</sub>
             </td>
             <td>
                 <sub><a href="https://api.oereb.bs.ch/capabilities/xml">Capabilities</a></sub>
@@ -213,7 +213,7 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
-                <sub>(Version 2.2.5)</sub>
+                <sub>(Version 2.4.2)</sub>
             </td>
             <td>
                 <sub><a href="https://api.oereb.bs.ch/extract/pdf/?EGRID=CH198970136775">PDF</a></sub>
@@ -460,42 +460,6 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub><a href="https://www.geoinfo.ch/">GEOINFO</a></sub>
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <sub>Schaffhausen (SH)</sub>
-            </td>
-            <td>
-                <sub>1.9.2</sub>
-            </td>
-            <td>
-                <sub><a href="https://oereb.geo.sh.ch/oereb/capabilities">Capabilities</a></sub>
-                <sub><a href="https://oereb.geo.sh.ch/oereb/extract/reduced/xml/geometry/CH290873665418">(Example)</a></sub>
-            </td>
-            <td>
-                <sub><a href="https://map.geo.sh.ch">Link</a></sub>
-            </td>
-            <td>
-                <sub><a href="https://github.com/geocloud/oereb_xml_pdf_service">xml2pdf Service</a></sub>
-            </td>
-            <td>
-                <sub><a href="https://oereb.geo.sh.ch/oereb/extract/reduced/pdf/CH290873665418">PDF</a></sub>
-            </td>
-            <td>
-                <sub>Yes (1.2.0)</sub>
-            </td>
-            <td>
-                <sub>No</sub>
-            </td>
-            <td>
-                <sub>Romedi Filli</sub>
-            </td>
-            <td>
-                <sub></sub>
-            </td>
-            <td>
-                <sub>self</sub>
             </td>
         </tr>
         <tr>
