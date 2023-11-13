@@ -464,42 +464,6 @@ Here you will find project management information. The documentation of the soft
         </tr>
         <tr>
             <td>
-                <sub>Schaffhausen (SH)</sub>
-            </td>
-            <td>
-                <sub>1.9.2</sub>
-            </td>
-            <td>
-                <sub><a href="https://oereb.geo.sh.ch/oereb/capabilities">Capabilities</a></sub>
-                <sub><a href="https://oereb.geo.sh.ch/oereb/extract/reduced/xml/geometry/CH290873665418">(Example)</a></sub>
-            </td>
-            <td>
-                <sub><a href="https://map.geo.sh.ch">Link</a></sub>
-            </td>
-            <td>
-                <sub><a href="https://github.com/geocloud/oereb_xml_pdf_service">xml2pdf Service</a></sub>
-            </td>
-            <td>
-                <sub><a href="https://oereb.geo.sh.ch/oereb/extract/reduced/pdf/CH290873665418">PDF</a></sub>
-            </td>
-            <td>
-                <sub>Yes (1.2.0)</sub>
-            </td>
-            <td>
-                <sub>No</sub>
-            </td>
-            <td>
-                <sub>Romedi Filli</sub>
-            </td>
-            <td>
-                <sub></sub>
-            </td>
-            <td>
-                <sub>self</sub>
-            </td>
-        </tr>
-        <tr>
-            <td>
                 <sub>Schwyz (SZ)</sub>
             </td>
             <td>
