@@ -201,7 +201,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>Basel-Stadt (BS)</sub>
             </td>
             <td>
-                <sub>2.2.3</sub>
+                <sub>2.2.6</sub>
             </td>
             <td>
                 <sub><a href="https://api.oereb.bs.ch/capabilities/xml">Capabilities</a></sub>
