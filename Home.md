@@ -421,7 +421,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>Neuchâtel (NE)</sub>
             </td>
             <td>
-                <sub>2.2.5</sub>
+                <sub>2.4.5</sub>
             </td>
             <td>
                 <sub>3</sub>
