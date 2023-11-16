@@ -521,13 +521,13 @@ Here you will find project management information. The documentation of the soft
                 <sub>(?)</sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
+                <sub><a href="https://map.geo.sz.ch/oereb/extract/pdf?IDENTDN=SZ0200001372&NUMBER=975">PDF</a></sub>
             </td>
             <td>
-                <sub>Yes (?)</sub>
+                <sub>Yes (1.2.2)</sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub>No</sub>
             </td>
             <td>
                 <sub>Marleen Schulze</sub>
@@ -536,7 +536,7 @@ Here you will find project management information. The documentation of the soft
                 <sub></sub>
             </td>
             <td>
-                <sub>?</sub>
+                <sub>self</sub>
             </td>
         </tr>
         <tr>
