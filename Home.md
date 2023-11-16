@@ -503,7 +503,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>Schwyz (SZ)</sub>
             </td>
             <td>
-                <sub>2.0.0.6b</sub>
+                <sub>2.4.6</sub>
             </td>
             <td>
                 <sub>3</sub>
