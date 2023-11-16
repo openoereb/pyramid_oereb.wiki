@@ -79,7 +79,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>No</sub>
             </td>
             <td>
-                <sub>Thomas Marti / Christian Gamma</sub>
+                <sub>Thomas Marti / Simone Stirnimann</sub>
             </td>
             <td>
                 <sub>-</sub>
@@ -120,10 +120,10 @@ Here you will find project management information. The documentation of the soft
                 <sub>No</sub>
             </td>
             <td>
-                <sub>Maximilian Höfer</sub>
+                <sub>Michaela Ramsauer (Geoinfo)</sub>
             </td>
             <td>
-                <sub>Maximilian Höfer</sub>
+                <sub>Michaela Ramsauer (Geoinfo)</sub>
             </td>
             <td>
                 <sub><a href="https://www.geoinfo.ch/">GEOINFO</a></sub>
@@ -161,10 +161,10 @@ Here you will find project management information. The documentation of the soft
                 <sub>No</sub>
             </td>
             <td>
-                <sub>Maximilian Höfer</sub>
+                <sub>Michaela Ramsauer (Geoinfo)</sub>
             </td>
             <td>
-                <sub>Maximilian Höfer</sub>
+                <sub>Michaela Ramsauer (Geoinfo)</sub>
             </td>
             <td>
                 <sub><a href="https://www.geoinfo.ch/">GEOINFO</a></sub>
@@ -366,7 +366,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>No</sub>
             </td>
             <td>
-                <sub>Peter Staub</sub>
+                <sub>Viktor Holdener</sub>
             </td>
             <td>
                 <sub></sub>
@@ -489,10 +489,10 @@ Here you will find project management information. The documentation of the soft
                 <sub>No</sub>
             </td>
             <td>
-                <sub>Maximilian Höfer</sub>
+                <sub>Michaela Ramsauer (Geoinfo)</sub>
             </td>
             <td>
-                <sub>Maximilian Höfer</sub>
+                <sub>Michaela Ramsauer (Geoinfo)</sub>
             </td>
             <td>
                 <sub><a href="https://www.geoinfo.ch/">GEOINFO</a></sub>
@@ -530,7 +530,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>?</sub>
             </td>
             <td>
-                <sub>Ralph Schuler</sub>
+                <sub>Marleen Schulze</sub>
             </td>
             <td>
                 <sub></sub>
@@ -610,7 +610,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>No</sub>
             </td>
             <td>
-                <sub>Urs Mäder</sub>
+                <sub>Urs Mäder, Pascal Arnet</sub>
             </td>
             <td>
                 <sub></sub>
