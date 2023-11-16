@@ -48,32 +48,32 @@ Here you will find project management information. The documentation of the soft
         </tr>
     </thead>
     <tbody>
-        <tr>
+               <tr>
             <td>
                 <sub><a href="https://ag.ch/oereb">Aargau (AG)</a></sub>
             </td>
             <td>
-                <sub>1.8.1</sub>
+                <sub>2.4.2</sub>
             </td>
             <td>
                 <sub>3</sub>
             </td>
             <td>
-                <sub><a href="https://api.geo.ag.ch/v1/oereb/capabilities/xml">Capabilities</a></sub>
-                <sub><a href="https://api.geo.ag.ch/v1/oereb/extract/reduced/xml/CH449583018718">(Example)</a></sub>
+                <sub><a href="https://api.geo.ag.ch/v2/oereb/capabilities/xml">Capabilities</a></sub>
+                <sub><a href="https://api.geo.ag.ch/v2/oereb/extract/xml?EGRID=CH945223779948">(Example)</a></sub>
             </td>
             <td>
-                <sub><a href="https://apps.geo.ag.ch/oereb/client/?map_x=2656666.000&map_y=1249270.000&map_zoom=2">Client</a></sub>
+                <sub><a href="https://apps.geo.ag.ch/oereb/client">Client</a></sub>
             </td>
             <td>
                 <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
-                <sub>(3.20)</sub>
+                <sub>(2.4.2)</sub>
             </td>
             <td>
-                <sub><a href="https://api.geo.ag.ch/v1/oereb/extract/reduced/pdf/CH449583018718">PDF</a></sub>
+                <sub><a href="https://api.geo.ag.ch/v2/oereb/extract/pdf/?EGRID=CH432377529890&_dc=1700143042110&LANG=de">PDF</a></sub>
             </td>
             <td>
-                <sub>Yes (1.2.0)</sub>
+                <sub>Yes (1.2.3)</sub>
             </td>
             <td>
                 <sub>No</sub>
