@@ -509,8 +509,8 @@ Here you will find project management information. The documentation of the soft
                 <sub>3</sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
-                <sub><a href="#">(?)</a></sub>
+                <sub><a href="https://map.geo.sz.ch/oereb/capabilities/xml">Capabilities</a></sub>
+                <sub><a href="https://map.geo.sz.ch/oereb/extract/xml?IDENTDN=SZ0200001372&NUMBER=975">(Example)</a></sub>
             </td>
             <td>
                 <sub><a href="#">?</a></sub>
