@@ -380,10 +380,10 @@ Here you will find project management information. The documentation of the soft
                 <sub>Jura (JU)</sub>
             </td>
             <td>
-                <sub>2.2.5</sub>
+                <sub>2.4.5</sub>
             </td>
             <td>
-                <sub>3</sub>
+                <sub>3.9</sub>
             </td>
             <td>
                 <sub><a href="https://geo.jura.ch/crdppf_server/capabilities/xml">Capabilities</a></sub>
@@ -391,11 +391,11 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub><a href="https://geo.jura.ch/crdppf/">Client</a></sub>
-                <sub><a href="https://github.com/SIT-Jura/crdppf">(Link Github)</a></sub>
+                <sub><a href="https://github.com/SIT-Jura/jura_crdppf">(Link Github)</a></sub>
             </td>
             <td>
                 <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
-                <sub>(2.2.5)</sub>
+                <sub>(2.4.4)</sub>
             </td>
             <td>
                 <sub><a href="https://geo.jura.ch/crdppf_server/extract/pdf?EGRID=CH285944067416">PDF</a></sub>
