@@ -63,7 +63,7 @@ Here you will find project management information. The documentation of the soft
                 <sub><a href="https://api.geo.ag.ch/v2/oereb/extract/xml?EGRID=CH945223779948">(Example)</a></sub>
             </td>
             <td>
-                <sub><a href="https://apps.geo.ag.ch/oereb/client">Client</a></sub>
+                <sub><a href="https://apps.geo.ag.ch/oereb/client">Client (Example)</a></sub>
             </td>
             <td>
                 <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
