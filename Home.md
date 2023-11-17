@@ -301,7 +301,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>2.4.1</sub>
             </td>
             <td>
-                <sub>3</sub>
+                <sub>3.9</sub>
             </td>
             <td>
                 <sub><a href="https://oereb.geo.gr.ch/oereb/capabilities/xml">Capabilities</a></sub>
