@@ -175,10 +175,10 @@ Here you will find project management information. The documentation of the soft
                 <sub><a href="https://www.baselland.ch/politik-und-behorden/direktionen/volkswirtschafts-und-gesundheitsdirektion/amt-fur-geoinformation/geoportal">Basel-Landschaft (BL)</a></sub>
             </td>
             <td>
-                <sub>2.2.5</sub>
+                <sub>2.4.5</sub>
             </td>
             <td>
-                <sub>3</sub>
+                <sub>3.9</sub>
             </td>
             <td>
                 <sub><a href="https://oereb.geo.bl.ch/capabilities/xml">Capabilities</a></sub>
@@ -190,13 +190,13 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
-                <sub>v2.2.5</sub>
+                <sub>(Version v2.4.2)</sub>
             </td>
             <td>
                 <sub><a href="https://oereb.geo.bl.ch/extract/pdf/?egrid=CH238278492791">PDF</a></sub>
             </td>
             <td>
-                <sub>Yes (1.2.2)</sub>
+                <sub>Yes (1.2.3)</sub>
             </td>
             <td>
                 <sub>No</sub>
