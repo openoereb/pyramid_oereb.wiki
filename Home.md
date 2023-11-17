@@ -298,7 +298,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>Graubünden (GR)</sub>
             </td>
             <td>
-                <sub>2.2.3</sub>
+                <sub>2.4.1</sub>
             </td>
             <td>
                 <sub>3</sub>
@@ -313,7 +313,7 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
-                <sub>(3.2.8)</sub>
+                <sub>(3.28)</sub>
             </td>
             <td>
                 <sub><a href="https://oereb.geo.gr.ch/oereb/extract/pdf?EGRID=CH367786689741">PDF</a></sub>
