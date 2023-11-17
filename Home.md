@@ -284,7 +284,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>Yes (de/fr)</sub>
             </td>
             <td>
-                <sub>Peter Schär</sub>
+                <sub>Peter Schär / Bernard Kessler</sub>
             </td>
             <td>
                 <sub>Peter Schär</sub>
