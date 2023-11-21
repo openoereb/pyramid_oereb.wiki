@@ -281,7 +281,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>3.9</sub>
             </td>
             <td>
-                <sub></sub>
+                <sub>Kubernetes</sub>
             </td>
             <td>
                 <sub><a href="https://www.oereb2.apps.be.ch/capabilities/xml">Capabilities</a></sub>
@@ -325,7 +325,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>3.9</sub>
             </td>
             <td>
-                <sub></sub>
+                <sub>Docker Container</sub>
             </td>
             <td>
                 <sub><a href="https://oereb.geo.gr.ch/oereb/capabilities/xml">Capabilities</a></sub>
@@ -454,10 +454,10 @@ Here you will find project management information. The documentation of the soft
                 <sub>2.4.5</sub>
             </td>
             <td>
-                <sub>3</sub>
+                <sub>3.9</sub>
             </td>
             <td>
-                <sub></sub>
+                <sub>Docker Container auf Linux Server</sub>
             </td>
             <td>
                 <sub><a href="https://sitn.ne.ch/crdppf/capabilities/xml">Capabilities</a></sub>
@@ -669,21 +669,20 @@ Here you will find project management information. The documentation of the soft
                 <sub>Fürstentum Liechtenstein (FL)</sub>
             </td>
             <td>
-                <sub>1.9.0</sub>
+                <sub>2.0.0</sub>
             </td>
             <td>
-                <sub>3</sub>
+                <sub>(vermutlich) 3.6 oder höher</sub>
             </td>
             <td>
-                <sub></sub>
+                <sub>Docker Container</sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
-                <sub><a href="#">(?)</a></sub>
+                <sub><a href="https://oerebstage.llv.li/oereb_server/capabilities/xml">Capabilities</a></sub>
+                <sub><a href="https://oereb.llv.li//oereb_service/extract/xml/?IDENTDN=FL0200000045&NUMBER=381">(Example)</a></sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
-                <sub><a href="#">(?)</a></sub>
+                <sub><a href="https://oereb.llv.li/oereb_client/?lang=de&map_x=2759000.000&map_y=1224000.000&map_zoom=0">Link</a></sub>
             </td>
             <td>
                 <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
