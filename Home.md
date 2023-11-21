@@ -544,7 +544,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>3</sub>
             </td>
             <td>
-                <sub></sub>
+                <sub>Docker Container</sub>
             </td>
             <td>
                 <sub><a href="https://map.geo.sz.ch/oereb/capabilities/xml">Capabilities</a></sub>
