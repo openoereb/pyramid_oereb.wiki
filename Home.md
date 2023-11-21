@@ -372,19 +372,18 @@ Here you will find project management information. The documentation of the soft
                 <sub>Docker Container</sub>
             </td>
             <td>
-                <sub><a href="https://map.geo.gl.ch/oereb/wsgi/oereb/capabilities">Capabilities</a></sub>
-                <sub><a href="https:/map.geo.gl.ch/oereb/wsgi/oereb/extract/reduced/json/CH352022786904">(Example)</a></sub>
+                <sub><a href="https://map.geo.gl.ch/oereb/capabilities/xml">Capabilities</a></sub>
+                <sub><a href="https://map.geo.gl.ch/oereb/extract/xml/?EGRID=CH692277336937">(Example)</a></sub>
             </td>
             <td>
                 <sub><a href="https://map.geo.gl.ch/?realty">Client</a></sub>
                 <sub><a href="#">(?)</a></sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
-                <sub>(?)</sub>
+                <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
+                <sub><a href="https://map.geo.gl.ch/oereb/extract/xml/?EGRID=CH692277336937">PDF</a></sub>
             </td>
             <td>
                 <sub>Yes (1.2.3)</sub>
