@@ -363,13 +363,13 @@ Here you will find project management information. The documentation of the soft
                 <sub>Glarus (GL)</sub>
             </td>
             <td>
-                <sub>1.7.5.dev20200602</sub>
+                <sub>2.4.4</sub>
             </td>
             <td>
-                <sub>3</sub>
+                <sub>3.9</sub>
             </td>
             <td>
-                <sub></sub>
+                <sub>Docker Container</sub>
             </td>
             <td>
                 <sub><a href="https://map.geo.gl.ch/oereb/wsgi/oereb/capabilities">Capabilities</a></sub>
@@ -387,7 +387,7 @@ Here you will find project management information. The documentation of the soft
                 <sub><a href="#">?</a></sub>
             </td>
             <td>
-                <sub>Yes (1.2.0)</sub>
+                <sub>Yes (1.2.3)</sub>
             </td>
             <td>
                 <sub>No</sub>
