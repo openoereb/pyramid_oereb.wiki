@@ -689,7 +689,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>(?)</sub>
             </td>
             <td>
-                <sub><a href="#">?</a></sub>
+                <sub><a href="https://oereb.llv.li//oereb_service/extract/pdf/?IDENTDN=FL0200000045&NUMBER=381">PDF</a></sub>
             </td>
             <td>
                 <sub>? (?)</sub>
