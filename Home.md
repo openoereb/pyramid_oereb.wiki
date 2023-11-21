@@ -18,6 +18,9 @@ Here you will find project management information. The documentation of the soft
             <th>
                 <sub>python Version</sub>
             </th>
+             <th>
+                <sub>Umgebung</sub>
+            </th>
             <th>
                 <sub>Web Service (example)</sub>
             </th>
@@ -59,6 +62,9 @@ Here you will find project management information. The documentation of the soft
                 <sub>3.9</sub>
             </td>
             <td>
+                <sub></sub>
+            </td>
+            <td>
                 <sub><a href="https://api.geo.ag.ch/v2/oereb/capabilities/xml">Capabilities</a></sub>
                 <sub><a href="https://api.geo.ag.ch/v2/oereb/extract/xml?EGRID=CH945223779948">(Example)</a></sub>
             </td>
@@ -97,6 +103,9 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub>3</sub>
+            </td>
+            <td>
+                <sub></sub>
             </td>
             <td>
                 <sub><a href="https://oereb.ai.ch/ktai/wsgi/oereb/capabilities/xml">Capabilities</a></sub>
@@ -140,6 +149,9 @@ Here you will find project management information. The documentation of the soft
                 <sub>3</sub>
             </td>
             <td>
+                <sub></sub>
+            </td>
+            <td>
                 <sub><a href="https://www.oereb.ar.ch/ktar/wsgi/oereb/capabilities/xml">Capabilities</a></sub>
                 <sub><a href="https://www.oereb.ar.ch/ktar/wsgi/oereb/extract/xml?EGRID=CH507735091315">(Example)</a></sub>
             </td>
@@ -179,6 +191,9 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub>3.9</sub>
+            </td>
+            <td>
+                <sub></sub>
             </td>
             <td>
                 <sub><a href="https://oereb.geo.bl.ch/capabilities/xml">Capabilities</a></sub>
@@ -222,6 +237,9 @@ Here you will find project management information. The documentation of the soft
                 <sub>3.9</sub>
             </td>
             <td>
+                <sub></sub>
+            </td>
+            <td>
                 <sub><a href="https://api.oereb.bs.ch/capabilities/xml">Capabilities</a></sub>
                 <sub><a href="https://api.oereb.bs.ch/extract/xml/?EGRID=CH116790897231">(Example)</a></sub>
             </td>
@@ -261,6 +279,9 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub>3.9</sub>
+            </td>
+            <td>
+                <sub></sub>
             </td>
             <td>
                 <sub><a href="https://www.oereb2.apps.be.ch/capabilities/xml">Capabilities</a></sub>
@@ -304,6 +325,9 @@ Here you will find project management information. The documentation of the soft
                 <sub>3.9</sub>
             </td>
             <td>
+                <sub></sub>
+            </td>
+            <td>
                 <sub><a href="https://oereb.geo.gr.ch/oereb/capabilities/xml">Capabilities</a></sub>
                 <sub><a href="https://oereb.geo.gr.ch/oereb/extract/xml?EGRID=CH367786689741">(Example)</a></sub>
             </td>
@@ -343,6 +367,9 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub>3</sub>
+            </td>
+            <td>
+                <sub></sub>
             </td>
             <td>
                 <sub><a href="https://map.geo.gl.ch/oereb/wsgi/oereb/capabilities">Capabilities</a></sub>
@@ -386,6 +413,9 @@ Here you will find project management information. The documentation of the soft
                 <sub>3.9</sub>
             </td>
             <td>
+                <sub></sub>
+            </td>
+            <td>
                 <sub><a href="https://geo.jura.ch/crdppf_server/capabilities/xml">Capabilities</a></sub>
                 <sub><a href="https://geo.jura.ch/crdppf_server/extract/xml?EGRID=CH285944067416">(Example)</a></sub>
             </td>
@@ -425,6 +455,9 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub>3</sub>
+            </td>
+            <td>
+                <sub></sub>
             </td>
             <td>
                 <sub><a href="https://sitn.ne.ch/crdppf/capabilities/xml">Capabilities</a></sub>
@@ -468,6 +501,9 @@ Here you will find project management information. The documentation of the soft
                 <sub>3</sub>
             </td>
             <td>
+                <sub></sub>
+            </td>
+            <td>
                 <sub><a href="https://oereb.geo.sg.ch/ktsg/wsgi/oereb/capabilities/xml">Capabilites</a></sub>
                 <sub><a href="https://oereb.geo.sg.ch/ktsg/wsgi/oereb/extract/xml?EGRID=CH297977929184">(Example)</a></sub>
             </td>
@@ -507,6 +543,9 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub>3</sub>
+            </td>
+            <td>
+                <sub></sub>
             </td>
             <td>
                 <sub><a href="https://map.geo.sz.ch/oereb/capabilities/xml">Capabilities</a></sub>
@@ -550,6 +589,9 @@ Here you will find project management information. The documentation of the soft
                 <sub>3</sub>
             </td>
             <td>
+                <sub></sub>
+            </td>
+            <td>
                 <sub><a href="https://map.geo.ti.ch/oereb2/capabilities/xml/">Capabilities</a></sub>
                 <sub><a href="https://map.geo.ti.ch/oereb2/extract/xml/?egrid=CH270787210274">(Example)</a></sub>
             </td>
@@ -591,6 +633,9 @@ Here you will find project management information. The documentation of the soft
                 <sub>3</sub>
             </td>
             <td>
+                <sub></sub>
+            </td>
+            <td>
                 <sub><a href="https://oereb.zg.ch/ors/capabilities">Capabilities</a></sub>
                 <sub><a href="https://oereb.zg.ch/ors/extract/reduced/xml/geometry/CH616580067755">(Example)</a></sub>
             </td>
@@ -628,6 +673,9 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub>3</sub>
+            </td>
+            <td>
+                <sub></sub>
             </td>
             <td>
                 <sub><a href="#">?</a></sub>
