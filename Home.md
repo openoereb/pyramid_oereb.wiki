@@ -635,17 +635,17 @@ Here you will find project management information. The documentation of the soft
                 <sub></sub>
             </td>
             <td>
-                <sub><a href="https://oereb.zg.ch/ors/capabilities">Capabilities</a></sub>
-                <sub><a href="https://oereb.zg.ch/ors/extract/reduced/xml/geometry/CH616580067755">(Example)</a></sub>
+                <sub><a href="https://oereb.zg.ch/oereb/capabilities/xml/">Capabilities</a></sub>
+                <sub><a href="https://oereb.zg.ch/oereb/extract/xml?EGRID=CH590674966554">(Example)</a></sub>
             </td>
             <td>
-                <sub><a href="https://zugmap.ch/bmcl/?project=ZugMap.ch%20G4&legend=%C3%96REB-Kataster">Link</a></sub>
+                <sub><a href="https://zugmap.ch/bmcl/?project=ZugMap.ch&legend=%C3%96REB-Kataster&rotation=0.00&scale=129088&center=2684000,1223566">Link</a></sub>
             </td>
             <td>
                 <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
             </td>
             <td>
-                <sub><a href="https://oereb.zg.ch/ors/extract/reduced/pdf/CH616580067755">PDF</a></sub>
+                <sub><a href="https://oereb.zg.ch/oereb/extract/pdf?EGRID=CH590674966554">PDF</a></sub>
             </td>
             <td>
                 <sub>Yes (1.2.0)</sub>
