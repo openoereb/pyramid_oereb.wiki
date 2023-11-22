@@ -626,7 +626,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>Zug (ZG)</sub>
             </td>
             <td>
-                <sub>1.9.1</sub>
+                <sub>2.4.6</sub>
             </td>
             <td>
                 <sub>3.9</sub>
