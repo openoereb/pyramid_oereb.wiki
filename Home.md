@@ -629,10 +629,10 @@ Here you will find project management information. The documentation of the soft
                 <sub>1.9.1</sub>
             </td>
             <td>
-                <sub>3</sub>
+                <sub>3.9</sub>
             </td>
             <td>
-                <sub></sub>
+                <sub>Docker Container</sub>
             </td>
             <td>
                 <sub><a href="https://oereb.zg.ch/oereb/capabilities/xml/">Capabilities</a></sub>
