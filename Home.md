@@ -582,13 +582,13 @@ Here you will find project management information. The documentation of the soft
                 <sub>Ticino (TI)</sub>
             </td>
             <td>
-                <sub>2.2.4</sub>
+                <sub>2.4.6</sub>
             </td>
             <td>
-                <sub>3</sub>
+                <sub>3.11</sub>
             </td>
             <td>
-                <sub></sub>
+                <sub>Docker Container</sub>
             </td>
             <td>
                 <sub><a href="https://map.geo.ti.ch/oereb2/capabilities/xml/">Capabilities</a></sub>
