@@ -143,13 +143,13 @@ Here you will find project management information. The documentation of the soft
                 <sub>Appenzell Ausserrhoden (AR)</sub>
             </td>
             <td>
-                <sub>2.2.5</sub>
+                <sub>2.4.5</sub>
             </td>
             <td>
-                <sub>3</sub>
+                <sub>3.9</sub>
             </td>
             <td>
-                <sub></sub>
+                <sub>Kubernetes/sub>
             </td>
             <td>
                 <sub><a href="https://www.oereb.ar.ch/ktar/wsgi/oereb/capabilities/xml">Capabilities</a></sub>
@@ -161,7 +161,7 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
-                <sub>(1.9.0)</sub>
+                <sub>(~ 2.4.2)</sub>
             </td>
             <td>
                 <sub><a href="https://www.oereb.ar.ch/ktar/wsgi/oereb/extract/pdf?EGRID=CH507735091315">PDF</a></sub>
@@ -173,10 +173,10 @@ Here you will find project management information. The documentation of the soft
                 <sub>No</sub>
             </td>
             <td>
-                <sub>Michaela Ramsauer (Geoinfo)</sub>
+                <sub>Ruben Grossmann (dev, GEOINFO)</sub>
             </td>
             <td>
-                <sub>Michaela Ramsauer (Geoinfo)</sub>
+                <sub>Etienne Grüebler (org, GEOINFO)</sub>
             </td>
             <td>
                 <sub><a href="https://www.geoinfo.ch/">GEOINFO</a></sub>
