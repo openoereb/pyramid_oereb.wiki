@@ -412,7 +412,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>3.9</sub>
             </td>
             <td>
-                <sub></sub>
+                <sub>Docker Container</sub>
             </td>
             <td>
                 <sub><a href="https://geo.jura.ch/crdppf_server/capabilities/xml">Capabilities</a></sub>
