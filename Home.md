@@ -62,7 +62,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>3.11</sub>
             </td>
             <td>
-                <sub></sub>
+                <sub>Docker Container</sub>
             </td>
             <td>
                 <sub><a href="https://api.geo.ag.ch/v2/oereb/capabilities/xml">Capabilities</a></sub>
