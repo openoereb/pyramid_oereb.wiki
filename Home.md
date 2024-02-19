@@ -424,7 +424,7 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
-                <sub>(2.4.4)</sub>
+                <sub>(2.4.2)</sub>
             </td>
             <td>
                 <sub><a href="https://geo.jura.ch/crdppf_server/extract/pdf?EGRID=CH285944067416">PDF</a></sub>
