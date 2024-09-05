@@ -322,7 +322,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>2.5.1</sub>
             </td>
             <td>
-                <sub>3.9</sub>
+                <sub>3.12</sub>
             </td>
             <td>
                 <sub>Docker Container</sub>
