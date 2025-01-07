@@ -18,11 +18,19 @@
 * Do a ```make doc```, and check quality of doc (in local browser)
 * Do a ```make checks```
 * Check that the package description is OK (and will be accepted by pypi.org) as follows:
-  * Make sure ```python3-setuptools```, ```python3-wheel``` and ```python3-pip``` packages are installed.
-  * Make sure you have the latest version of PyPA’s [```build```](https://packaging.python.org/en/latest/key_projects/#build) installed: ```python3 -m pip install --upgrade build```
-  * Create local packages: navigate to the directory where ```pyproject.toml``` is located and execute ```python3 -m build```
-  * Then, make sure ```twine``` is installed in a current version with ```python3 -m pip install --user --upgrade twine```
-  * Run the check with ```python3 -m twine check dist/*```
+  * Make sure [`python3-pip`](https://pip.pypa.io/en/stable/installation/), [`python3-setuptools`](https://pypi.org/project/setuptools/) and [`python3-wheel`](https://pypi.org/project/wheel/) packages are installed: 
+     * `python3 -m ensurepip --upgrade`
+     * `python3 -m pip install --upgrade setuptools`
+     * `python3 -m pip install --upgrade wheel`
+
+  * Make sure you have the latest version of PyPA’s [```build```](https://packaging.python.org/en/latest/key_projects/#build) installed:
+     * `python3 -m pip install --upgrade build`
+  * Build local packages: 
+     * Navigate to the directory where `pyproject.toml` is located
+     * Execute `python3 -m build`
+  * Make sure [`twine`](https://pypi.org/project/twine/) is installed in a current version:
+     * `python3 -m pip install --user --upgrade twine`
+  * Run the check with `python3 -m twine check dist/*`
   * If you get an error with the ```.rst```, you can use the Python package ```rstcheck``` to get a full list of issues.
 * Commit doc changes; you can push them right away, unless you are unsure about some points, in which case you can go through the normal pull request process.
 
