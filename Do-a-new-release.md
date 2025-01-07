@@ -8,7 +8,7 @@
 ### Quality check
 * Be sure to be working on master branch, and do ```git pull```
 * Check release number: Edit ```pyproject.toml``` -> check version number is target number
-* If a new number is needed, choose a version number. To see which version was previously published, do ```pip search pyramid_oereb``` (or check on pypi.org). To see all versions that have been previously published, use the following trick: ```pip install pyramid_oereb==999```
+* If a new number is needed, choose a version number. To see which version was previously published, check [pyramid_oereb](https://pypi.org/project/pyramid-oereb/). To see all versions that have been previously published, use the following trick: ```pip install pyramid_oereb==999```
 * Delete all local docker images and do a ```make clean-all```
 * Do a ```make serve``` locally and check that json, xml and pdf generation are functional:
   * http://localhost:6543/oereb/extract/reduced/xml/CH113928077734
@@ -18,8 +18,10 @@
 * Do a ```make doc```, and check quality of doc (in local browser)
 * Do a ```make checks```
 * Check that the package description is OK (and will be accepted by pypi.org) as follows:
-  * Make sure ```python3-setuptools``` and ```python3-pip``` packages are installed. Then, make sure ```twine``` is installed in a current version with ```python3 -m pip install --user --upgrade twine```
-  * Create local packages with ```python3 setup.py sdist bdist_wheel```
+  * Make sure ```python3-setuptools```, ```python3-wheel``` and ```python3-pip``` packages are installed.
+  * Make sure you have the latest version of PyPA’s [```build``](https://packaging.python.org/en/latest/key_projects/#build) installed: ```python3 -m pip install --upgrade build```
+  * Create local packages by executing ```python3 -m build``` in the same directory where ```pyproject.toml``` is located
+  * Then, make sure ```twine``` is installed in a current version with ```python3 -m pip install --user --upgrade twine```
   * Run the check with ```python3 -m twine check dist/*```
   * If you get an error with the ```.rst```, you can use the Python package ```rstcheck``` to get a full list of issues.
 * Commit doc changes; you can push them right away, unless you are unsure about some points, in which case you can go through the normal pull request process.
