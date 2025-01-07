@@ -56,7 +56,7 @@ If CI is clean and release is present on both platforms (pypi and dockerhub), co
 
 ## Doing a testing release
 1. Register on https://test.pypi.org/ and confirm your email.
-1. On your local source code, switch to the branch you would like to create a test release for, then choose a dev version number (like `1.2.3.dev1`) in `setup.py`.
+1. On your local source code, switch to the branch you would like to create a test release for, then choose a dev version number (like `1.2.3.dev1`) in `pyproject.toml`.
 1. Build the project.
 1. Follow instructions on https://packaging.python.org/tutorials/packaging-projects/. (Points "Generating distribution archives" and "Upload distribution archives"). On Ubuntu 18, you probably will need to do in addition this to avoid a keyring error: `pip3 install --upgrade keyrings.alt`.
 1. Before uploading to test.pypi.org, check that the dist contains everything you want (check it in the console output when the dist is generated, or in the archive generated into the dist directory)
