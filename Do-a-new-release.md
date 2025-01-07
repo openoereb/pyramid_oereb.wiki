@@ -20,7 +20,7 @@
 * Check that the package description is OK (and will be accepted by pypi.org) as follows:
   * Make sure ```python3-setuptools```, ```python3-wheel``` and ```python3-pip``` packages are installed.
   * Make sure you have the latest version of PyPA’s [```build```](https://packaging.python.org/en/latest/key_projects/#build) installed: ```python3 -m pip install --upgrade build```
-  * Create local packages by executing ```python3 -m build``` in the same directory where ```pyproject.toml``` is located
+  * Create local packages: navigate to the directory where ```pyproject.toml``` is located and execute ```python3 -m build```
   * Then, make sure ```twine``` is installed in a current version with ```python3 -m pip install --user --upgrade twine```
   * Run the check with ```python3 -m twine check dist/*```
   * If you get an error with the ```.rst```, you can use the Python package ```rstcheck``` to get a full list of issues.
