@@ -35,7 +35,7 @@
   * Note that this may take some time (the release pushes are done by GitHub Actions, at the end of the CI of the latest push)
 
 ### Increment version number in source
-* Edit ```setup.py``` to increment version number (for new daily builds) and push right away, so that next daily builds have higher number
+* Edit ```pyproject.toml``` to increment version number (for new daily builds) and push right away, so that next daily builds have higher number
 
 ### GitHub release notes
 Set release notes in GitHub user interface:
