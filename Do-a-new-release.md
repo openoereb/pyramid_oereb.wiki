@@ -18,11 +18,8 @@
 * Do a ```make doc```, and check quality of doc (in local browser)
 * Do a ```make checks```
 * Check that the package description is OK (and will be accepted by pypi.org) as follows:
-  * Make sure [`python3-pip`](https://pip.pypa.io/en/stable/installation/), [`python3-setuptools`](https://pypi.org/project/setuptools/) and [`python3-wheel`](https://pypi.org/project/wheel/) packages are installed: 
+  * Make sure [`python3-pip`](https://pip.pypa.io/en/stable/installation/) is installed: 
      * `python3 -m ensurepip --upgrade`
-     * `python3 -m pip install --upgrade setuptools`
-     * `python3 -m pip install --upgrade wheel`
-
   * Make sure you have the latest version of PyPA’s [```build```](https://packaging.python.org/en/latest/key_projects/#build) installed:
      * `python3 -m pip install --upgrade build`
   * Build local packages: 
