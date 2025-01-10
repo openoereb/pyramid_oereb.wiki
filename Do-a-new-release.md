@@ -21,9 +21,9 @@
   * Check the xml and json generation:
     * http://localhost:6543/oereb/extract/xml?EGRID=CH113928077734
     * http://localhost:6543/oereb/extract/json?EGRID=CH113928077734
-  * To check the pdf generation:
+  * To check the pdf generation, you additionally need a running instance of the https://github.com/openoereb/pyramid_oereb_mfp project:
     * Clone the https://github.com/openoereb/pyramid_oereb_mfp repository
-    * Navigate to the projects' root directory and do: `make serve`
+    * Navigate to the root directory of the pyramid_oereb_mfp project and execute: `make serve`
     * Check http://localhost:6543/oereb/extract/pdf?EGRID=CH113928077734
 * Update migration notes (file ```doc/source/changes.rst```), if applicable, and edit the changelog (file ```CHANGES.rst```)
 * Do a ```make doc```, and check quality of doc (in local browser)
