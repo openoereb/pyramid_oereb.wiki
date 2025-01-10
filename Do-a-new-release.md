@@ -17,7 +17,7 @@
   * Depending on your OS do:
     * Linux: `docker compose run --rm -u $(id -u):$(id -g) oereb-make build`
     * MAC/Windows: `docker compose run --rm oereb-make build`
-  * `docker compose up`
+  * Execute `docker compose up`. Sometimes the local postgres port is already in use, and you must override it: `EXPOSED_PGPORT=5433 docker compose up`
   * Check the xml and json generation:
     * http://localhost:6543/oereb/extract/xml?EGRID=CH113928077734
     * http://localhost:6543/oereb/extract/json?EGRID=CH113928077734
