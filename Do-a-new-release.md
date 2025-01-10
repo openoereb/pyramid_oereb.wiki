@@ -26,7 +26,7 @@
     * Navigate to the root directory of the pyramid_oereb_mfp project and execute: `make serve`
     * Check http://localhost:6543/oereb/extract/pdf?EGRID=CH113928077734
 * Update migration notes (file ```doc/source/changes.rst```), if applicable, and edit the changelog (file ```CHANGES.rst```)
-* Do a ```make doc```, and check quality of doc (in local browser)
+* Do a ```make doc-html```, and check quality of doc (copy absolute path of the file pyramid_oereb/doc/build/html/index.html into your browser)
 * Do a ```make checks```
 * Check that the package description is OK (and will be accepted by pypi.org) as follows:
   * Make sure [`python3-pip`](https://pip.pypa.io/en/stable/installation/) is installed: 
