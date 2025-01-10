@@ -10,10 +10,21 @@
 * Check release number: Edit ```pyproject.toml``` -> check version number is target number
 * If a new number is needed, choose a version number. To see which version was previously published, check [pyramid_oereb](https://pypi.org/project/pyramid-oereb/). To see all versions that have been previously published, use the following trick: ```pip install pyramid_oereb==999```
 * Delete all local docker images and do a ```make clean-all```
-* Do a ```make serve``` locally and check that json, xml and pdf generation are functional:
-  * http://localhost:6543/oereb/extract/reduced/xml/CH113928077734
-  * http://localhost:6543/oereb/extract/reduced/json/CH113928077734
-  * http://localhost:6543/oereb/extract/reduced/pdf/CH113928077734 (requires current running instance of https://github.com/openoereb/pyramid_oereb_mfp)
+* Delete the pyramid_oereb docker volume, if present, in order to start with a clean setup: 
+  * `docker volume rm pyramid_oereb_venvs`
+* Check that the json, xml and pdf generations are functional by starting a local development server:
+  * `docker network create print-network`
+  * Depending on your OS do:
+    * Linux: `docker compose run --rm -u $(id -u):$(id -g) oereb-make build`
+    * MAC/Windows: `docker compose run --rm oereb-make build`
+  * `docker compose up`
+  * Check the xml and json generation:
+    * http://localhost:6543/oereb/extract/xml?EGRID=CH113928077734
+    * http://localhost:6543/oereb/extract/json?EGRID=CH113928077734
+  * To check the pdf generation:
+    * Clone the https://github.com/openoereb/pyramid_oereb_mfp repository
+    * Navigate to the projects' root directory and do: `make serve`
+    * Check http://localhost:6543/oereb/extract/pdf?EGRID=CH113928077734
 * Update migration notes (file ```doc/source/changes.rst```), if applicable, and edit the changelog (file ```CHANGES.rst```)
 * Do a ```make doc```, and check quality of doc (in local browser)
 * Do a ```make checks```
