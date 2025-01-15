@@ -27,7 +27,7 @@
   1. ```
      docker network create print-network
      ```
-  1. Depending on your OS do:
+  2. Depending on your OS do:
      * Linux: 
        ```
        docker compose run --rm -u $(id -u):$(id -g) oereb-make build
@@ -36,7 +36,7 @@
        ```
        docker compose run --rm oereb-make build
        ```
-  1. Execute 
+  3. Execute 
      ```
      docker compose up
      ```
@@ -44,10 +44,10 @@
      ```
      EXPOSED_PGPORT=5433 docker compose up
      ```
-  1. Check the xml and json generation:
+  4. Check the xml and json generation:
      * http://localhost:6543/oereb/extract/xml?EGRID=CH113928077734
      * http://localhost:6543/oereb/extract/json?EGRID=CH113928077734
-  1. To check the pdf generation, you additionally need a running instance of the https://github.com/openoereb/pyramid_oereb_mfp project:
+  5. To check the pdf generation, you additionally need a running instance of the https://github.com/openoereb/pyramid_oereb_mfp project:
      * Clone the https://github.com/openoereb/pyramid_oereb_mfp repository
      * Navigate to the root directory of the pyramid_oereb_mfp project and execute: 
        ```
