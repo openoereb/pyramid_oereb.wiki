@@ -80,6 +80,7 @@
        python3 -m build
        ```
   * Make sure [`twine`](https://pypi.org/project/twine/) is installed in a current version:
+     * **Note**: Currently there is a bug in twine v6.1.0, use twine v6.0.1 instead.
      * ```
        python3 -m pip install --user --upgrade twine
        ```
