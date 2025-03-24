@@ -626,10 +626,10 @@ Here you will find project management information. The documentation of the soft
                 <sub>Zug (ZG)</sub>
             </td>
             <td>
-                <sub>2.4.6</sub>
+                <sub>2.5.5</sub>
             </td>
             <td>
-                <sub>3.9</sub>
+                <sub>3.11</sub>
             </td>
             <td>
                 <sub>Docker Container</sub>
@@ -648,7 +648,7 @@ Here you will find project management information. The documentation of the soft
                 <sub><a href="https://oereb.zg.ch/oereb/extract/pdf?EGRID=CH590674966554">PDF</a></sub>
             </td>
             <td>
-                <sub>Yes (1.2.0)</sub>
+                <sub>Yes (1.2.3)</sub>
             </td>
             <td>
                 <sub>No</sub>
