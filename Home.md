@@ -201,7 +201,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>Basel-Stadt (BS)</sub>
             </td>
             <td>
-                <sub>2.2.6</sub>
+                <sub>2.5.4</sub>
             </td>
             <td>
                 <sub><a href="https://api.oereb.bs.ch/capabilities/xml">Capabilities</a></sub>
@@ -213,7 +213,7 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
-                <sub>(Version 2.4.2)</sub>
+                <sub>(Version 3.31.5)</sub>
             </td>
             <td>
                 <sub><a href="https://api.oereb.bs.ch/extract/pdf/?EGRID=CH198970136775">PDF</a></sub>
