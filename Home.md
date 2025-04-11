@@ -538,10 +538,10 @@ Here you will find project management information. The documentation of the soft
                 <sub>Schwyz (SZ)</sub>
             </td>
             <td>
-                <sub>2.5.3</sub>
+                <sub>2.5.5</sub>
             </td>
             <td>
-                <sub>3</sub>
+                <sub>3.11</sub>
             </td>
             <td>
                 <sub>Docker Container</sub>
