@@ -629,7 +629,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>2.5.5</sub>
             </td>
             <td>
-                <sub>3.11</sub>
+                <sub>3.13</sub>
             </td>
             <td>
                 <sub>Docker Container</sub>
