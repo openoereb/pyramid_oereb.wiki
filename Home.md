@@ -59,7 +59,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>2.5.6</sub>
             </td>
             <td>
-                <sub>3.12.5</sub>
+                <sub>3.12</sub>
             </td>
             <td>
                 <sub>Docker Container</sub>
