@@ -56,10 +56,10 @@ Here you will find project management information. The documentation of the soft
                 <sub><a href="https://ag.ch/oereb">Aargau (AG)</a></sub>
             </td>
             <td>
-                <sub>2.5.4</sub>
+                <sub>2.5.6</sub>
             </td>
             <td>
-                <sub>3.11</sub>
+                <sub>3.12.5</sub>
             </td>
             <td>
                 <sub>Docker Container</sub>
