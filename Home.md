@@ -56,10 +56,10 @@ Here you will find project management information. The documentation of the soft
                 <sub><a href="https://ag.ch/oereb">Aargau (AG)</a></sub>
             </td>
             <td>
-                <sub>2.5.4</sub>
+                <sub>2.5.6</sub>
             </td>
             <td>
-                <sub>3.11</sub>
+                <sub>3.12</sub>
             </td>
             <td>
                 <sub>Docker Container</sub>
@@ -73,7 +73,7 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
-                <sub>2.4.2 (mfp 3.30)</sub>
+                <sub>2.5.6 (mfp 3.30)</sub>
             </td>
             <td>
                 <sub><a href="https://api.geo.ag.ch/v2/oereb/extract/pdf/?EGRID=CH432377529890&_dc=1700143042110&LANG=de">PDF</a></sub>
@@ -129,6 +129,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>No</sub>
             </td>
             <td>
+                <sub>Ruben Grossmann (dev, GEOINFO)</sub>
             </td>
             <td>
                 <sub>Peter Mayrhofer (org, GEOINFO)</sub>
@@ -172,6 +173,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>No</sub>
             </td>
             <td>
+                <sub>Ruben Grossmann (dev, GEOINFO)</sub>
             </td>
             <td>
                 <sub>Peter Mayrhofer (org, GEOINFO)</sub>
@@ -273,10 +275,10 @@ Here you will find project management information. The documentation of the soft
                 <sub>Bern (BE)</sub>
             </td>
             <td>
-                <sub>2.5.3</sub>
+                <sub>2.5.6</sub>
             </td>
             <td>
-                <sub>3.11</sub>
+                <sub>3.12</sub>
             </td>
             <td>
                 <sub>Kubernetes</sub>
@@ -291,7 +293,7 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
-                <sub>2.4.2 (mfp 3.29.4)</sub>
+                <sub>2.5.6 (mfp 3.31.5)</sub>
             </td>
             <td>
                 <sub><a href="https://www.oereb2.apps.be.ch/extract/pdf?egrid=CH173510804618">PDF</a></sub>
@@ -522,6 +524,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>No</sub>
             </td>
             <td>
+                <sub>Ruben Grossmann (dev, GEOINFO)</sub>
             </td>
             <td>
                 <sub>Peter Mayrhofer (org, GEOINFO)</sub>
@@ -535,10 +538,10 @@ Here you will find project management information. The documentation of the soft
                 <sub>Schwyz (SZ)</sub>
             </td>
             <td>
-                <sub>2.5.3</sub>
+                <sub>2.5.5</sub>
             </td>
             <td>
-                <sub>3</sub>
+                <sub>3.11</sub>
             </td>
             <td>
                 <sub>Docker Container</sub>
@@ -553,7 +556,7 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
-                <sub>(3.28)</sub>
+                <sub>(3.31.5)</sub>
             </td>
             <td>
                 <sub><a href="https://map.geo.sz.ch/oereb/extract/pdf?IDENTDN=SZ0200001372&NUMBER=975">PDF</a></sub>
@@ -623,10 +626,10 @@ Here you will find project management information. The documentation of the soft
                 <sub>Zug (ZG)</sub>
             </td>
             <td>
-                <sub>2.4.6</sub>
+                <sub>2.5.6</sub>
             </td>
             <td>
-                <sub>3.9</sub>
+                <sub>3.13</sub>
             </td>
             <td>
                 <sub>Docker Container</sub>
@@ -645,7 +648,7 @@ Here you will find project management information. The documentation of the soft
                 <sub><a href="https://oereb.zg.ch/oereb/extract/pdf?EGRID=CH590674966554">PDF</a></sub>
             </td>
             <td>
-                <sub>Yes (1.2.0)</sub>
+                <sub>Yes (1.2.3)</sub>
             </td>
             <td>
                 <sub>No</sub>
