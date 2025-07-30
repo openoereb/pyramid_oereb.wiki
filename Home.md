@@ -129,10 +129,9 @@ Here you will find project management information. The documentation of the soft
                 <sub>No</sub>
             </td>
             <td>
-                <sub>Ruben Grossmann (dev, GEOINFO)</sub>
             </td>
             <td>
-                <sub>Etienne Grüebler (org, GEOINFO)</sub>
+                <sub>Peter Mayrhofer (org, GEOINFO)</sub>
             </td>
             <td>
                 <sub><a href="https://www.geoinfo.ch/">GEOINFO</a></sub>
@@ -173,10 +172,9 @@ Here you will find project management information. The documentation of the soft
                 <sub>No</sub>
             </td>
             <td>
-                <sub>Ruben Grossmann (dev, GEOINFO)</sub>
             </td>
             <td>
-                <sub>Etienne Grüebler (org, GEOINFO)</sub>
+                <sub>Peter Mayrhofer (org, GEOINFO)</sub>
             </td>
             <td>
                 <sub><a href="https://www.geoinfo.ch/">GEOINFO</a></sub>
@@ -524,10 +522,9 @@ Here you will find project management information. The documentation of the soft
                 <sub>No</sub>
             </td>
             <td>
-                <sub>Ruben Grossmann (dev, GEOINFO)</sub>
             </td>
             <td>
-                <sub>Etienne Grüebler (org, GEOINFO)</sub>
+                <sub>Peter Mayrhofer (org, GEOINFO)</sub>
             </td>
             <td>
                 <sub><a href="https://www.geoinfo.ch/">GEOINFO</a></sub>
