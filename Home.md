@@ -211,7 +211,7 @@ Here you will find project management information. The documentation of the soft
                 <sub><a href="https://oereb.geo.bl.ch/extract/pdf/?egrid=CH238278492791">PDF</a></sub>
             </td>
             <td>
-                <sub>Yes (1.2.4)</sub>
+                <sub>Yes (1.2.6)</sub>
             </td>
             <td>
                 <sub>No</sub>
