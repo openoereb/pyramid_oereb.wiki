@@ -79,7 +79,7 @@ Here you will find project management information. The documentation of the soft
                 <sub><a href="https://api.geo.ag.ch/v2/oereb/extract/pdf/?EGRID=CH432377529890&_dc=1700143042110&LANG=de">PDF</a></sub>
             </td>
             <td>
-                <sub>Yes (1.2.3)</sub>
+                <sub>Yes (1.2.4)</sub>
             </td>
             <td>
                 <sub>No</sub>
