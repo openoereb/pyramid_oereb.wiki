@@ -380,7 +380,7 @@ Here you will find project management information. The documentation of the soft
                 <sub><a href="#">(?)</a></sub>
             </td>
             <td>
-                <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
+                <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a> (mfp v3.33)</sub>
             </td>
             <td>
                 <sub><a href="https://map.geo.gl.ch/oereb/extract/xml/?EGRID=CH692277336937">PDF</a></sub>
