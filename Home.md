@@ -56,7 +56,7 @@ Here you will find project management information. The documentation of the soft
                 <sub><a href="https://ag.ch/oereb">Aargau (AG)</a></sub>
             </td>
             <td>
-                <sub>2.5.6</sub>
+                <sub>2.5.8</sub>
             </td>
             <td>
                 <sub>3.12</sub>
@@ -73,13 +73,13 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
-                <sub>2.5.6 (mfp 3.30)</sub>
+                <sub>2.5.6 (mfp 3.33)</sub>
             </td>
             <td>
                 <sub><a href="https://api.geo.ag.ch/v2/oereb/extract/pdf/?EGRID=CH432377529890&_dc=1700143042110&LANG=de">PDF</a></sub>
             </td>
             <td>
-                <sub>Yes (1.2.3)</sub>
+                <sub>Yes (1.2.4)</sub>
             </td>
             <td>
                 <sub>No</sub>
@@ -187,10 +187,10 @@ Here you will find project management information. The documentation of the soft
                 <sub><a href="https://www.baselland.ch/politik-und-behorden/direktionen/volkswirtschafts-und-gesundheitsdirektion/amt-fur-geoinformation/geoportal">Basel-Landschaft (BL)</a></sub>
             </td>
             <td>
-                <sub>2.5.0</sub>
+                <sub>2.5.8</sub>
             </td>
             <td>
-                <sub>3.9</sub>
+                <sub>3.12</sub>
             </td>
             <td>
                 <sub></sub>
@@ -211,7 +211,7 @@ Here you will find project management information. The documentation of the soft
                 <sub><a href="https://oereb.geo.bl.ch/extract/pdf/?egrid=CH238278492791">PDF</a></sub>
             </td>
             <td>
-                <sub>Yes (1.2.4)</sub>
+                <sub>Yes (1.2.6)</sub>
             </td>
             <td>
                 <sub>No</sub>
@@ -366,7 +366,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>2.5.8</sub>
             </td>
             <td>
-                <sub>3.14.2</sub>
+                <sub>3.14</sub>
             </td>
             <td>
                 <sub>Docker Container</sub>
@@ -406,10 +406,10 @@ Here you will find project management information. The documentation of the soft
                 <sub>Jura (JU)</sub>
             </td>
             <td>
-                <sub>2.5.5</sub>
+                <sub>2.5.8</sub>
             </td>
             <td>
-                <sub>3.9</sub>
+                <sub>3.11</sub>
             </td>
             <td>
                 <sub>Docker Container</sub>
@@ -424,7 +424,7 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
-                <sub>(2.4.2)</sub>
+                <sub>Pyramid_oereb_mfp 2.5.6 (mfp 3.31.5)</sub>
             </td>
             <td>
                 <sub><a href="https://geo.jura.ch/crdppf_server/extract/pdf?EGRID=CH285944067416">PDF</a></sub>
@@ -626,7 +626,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>Zug (ZG)</sub>
             </td>
             <td>
-                <sub>2.5.6</sub>
+                <sub>2.5.8</sub>
             </td>
             <td>
                 <sub>3.13</sub>
