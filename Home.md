@@ -275,7 +275,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>Bern (BE)</sub>
             </td>
             <td>
-                <sub>2.5.6</sub>
+                <sub>2.5.9</sub>
             </td>
             <td>
                 <sub>3.12</sub>
@@ -293,7 +293,7 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
-                <sub>2.5.6 (mfp 3.31.5)</sub>
+                <sub>2.5.9 (mfp 4.0)</sub>
             </td>
             <td>
                 <sub><a href="https://www.oereb2.apps.be.ch/extract/pdf?egrid=CH173510804618">PDF</a></sub>
