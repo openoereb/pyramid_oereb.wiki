@@ -406,7 +406,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>Jura (JU)</sub>
             </td>
             <td>
-                <sub>2.5.8</sub>
+                <sub>2.5.9</sub>
             </td>
             <td>
                 <sub>3.11</sub>
