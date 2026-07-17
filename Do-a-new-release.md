@@ -38,11 +38,11 @@
        ```
   3. Execute 
      ```
-     docker compose up
+     docker compose up -d
      ```
      Sometimes the local postgres port is already in use, and you must override it: 
      ```
-     EXPOSED_PGPORT=5433 docker compose up
+     EXPOSED_PGPORT=5433 docker compose up -d
      ```
   4. Check the xml and json generation:
      * http://localhost:6543/oereb/extract/xml?EGRID=CH113928077734
