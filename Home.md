@@ -643,7 +643,7 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
-                <sub>v.3.33</sub>
+                <sub>v.4.0.6</sub>
             </td>
             <td>
                 <sub><a href="https://oereb.zg.ch/oereb/extract/pdf?EGRID=CH590674966554">PDF</a></sub>
