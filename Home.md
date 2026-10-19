@@ -595,7 +595,7 @@ Here you will find project management information. The documentation of the soft
                 <sub><a href="https://map.geo.ti.ch/oereb2/extract/xml/?egrid=CH270787210274">(Example)</a></sub>
             </td>
             <td>
-                <sub><a href="crdpp.geo.ti.ch">PDF</a></sub>
+                <sub><a href="crdpp.geo.ti.ch">Link</a></sub>
                 <sub><a href="https://map.geo.ti.ch/oereb2/extract/url/?egrid=CH270787210274">(Example)</a></sub>
             </td>
             <td>
@@ -603,7 +603,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>2.6.0 (mfp 4.0)</sub>
             </td>
             <td>
-                <sub><a href="https://map.geo.ti.ch/oereb2/extract/pdf/?egrid=CH270787210274">Link</a></sub>
+                <sub><a href="https://map.geo.ti.ch/oereb2/extract/pdf/?egrid=CH270787210274">PDF</a></sub>
             </td>
             <td>
                 <sub>No</sub>
