@@ -588,7 +588,7 @@ Here you will find project management information. The documentation of the soft
                 <sub>3.14.8</sub>
             </td>
             <td>
-                <sub>Docker Container</sub>
+                <sub>Kubernetes</sub>
             </td>
             <td>
                 <sub><a href="https://map.geo.ti.ch/oereb2/capabilities/xml/">Capabilities</a></sub>
