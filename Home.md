@@ -552,7 +552,7 @@ Here you will find project management information. The documentation of the soft
             </td>
             <td>
                 <sub><a href="https://map.geo.sz.ch/s/86Zpdo">Link Geoportal</a></sub>
-                <sub><a href="https://map.geo.sz.ch/oereb/extract/url?IDENTDN=SZ0200001372&NUMBER=975">(Example)</a></sub>
+                <sub><a href="https://map.geo.sz.ch/oereb/extract/url?IDENTDN=SZ0200001372&NUMBER=975">Client (Example)</a></sub>
             </td>
             <td>
                 <sub><a href="https://github.com/openoereb/pyramid_oereb_mfp">pyramid_oereb_mfp</a></sub>
